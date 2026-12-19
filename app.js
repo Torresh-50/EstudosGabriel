@@ -3,6 +3,70 @@
    questões de questoes.json. Progresso em localStorage (chave versionada). */
 const CHAVE = "gabriel-concursos-v1";
 const GRAN_URL = "https://questoes.grancursosonline.com.br/aluno/filtro/concursos";
+const GRAN_ATALHOS = {
+  "Interpretação de texto": "403701",
+  "Emprego do sinal indicativo de crase": "403682",
+  "Concordância verbal": "403658",
+  "Regência verbal": "403657",
+  "Pontuação": "403666",
+  "Acentuação gráfica": "403613",
+  "Ortografia": "403613",
+  "Sintaxe": "403652",
+  "Classes de palavras": "419336",
+  "Coesão textual": "409551",
+  "Proposições e conectivos": "404259",
+  "Tabela-verdade": "404261",
+  "Equivalências": "404263",
+  "Negações": "411072",
+  "Diagramas lógicos": "406162",
+  "Operações com conjuntos": "404270",
+  "Sequências": "404279",
+  "Porcentagem e regra de três": "425348",
+  "Análise combinatória": "404273",
+  "Probabilidade básica": "404275",
+  "Estruturas lógicas e argumentação": "404259",
+  "Direitos e garantias fundamentais (art. 5º)": "405219",
+  "Princípios fundamentais": "405212",
+  "Direitos sociais": "405227",
+  "Organização do Estado": "405231",
+  "Poder Legislativo": "405248",
+  "Poder Executivo": "405260",
+  "Segurança pública (art. 144)": "405289",
+  "Direitos políticos e partidos": "405229",
+  "Remédios constitucionais": "405220",
+  "Teoria do crime — tentativa": "406256",
+  "Teoria do crime — crime impossível": "406256",
+  "Tipicidade": "418533",
+  "Ilicitude e suas causas de exclusão": "418539",
+  "Culpabilidade": "406273",
+  "Concurso de pessoas": "406278",
+  "Penas": "406284",
+  "Crimes contra a pessoa": "418778",
+  "Crimes contra o patrimônio": "406339",
+  "Crimes contra a administração pública": "406349",
+  "Inquérito policial": "406609",
+  "Ação penal": "421151",
+  "Prisão em flagrante": "406673",
+  "Prisão e liberdade provisória": "406674,406677",
+  "Provas": "406643",
+  "Provas — busca e apreensão": "406643",
+  "Provas — cadeia de custódia": "406643",
+  "Provas — prova testemunhal": "406643",
+  "Jurisdição e competência": "406626",
+  "Sujeitos processuais": "406660",
+  "Estatuto do Desarmamento": "406528",
+  "ECA": "406376",
+  "Estatuto da Pessoa Idosa": "406473",
+  "Lei de Drogas": "406529",
+  "Lei Maria da Penha": "406410",
+  "Abuso de autoridade": "406521",
+  "Crimes hediondos": "406524",
+  "Tortura": "406526",
+  "Organizações criminosas": "421165",
+  "Juizados Especiais Criminais": "406711"
+};
+function granUrl(assunto) { const id = GRAN_ATALHOS[assunto];
+  return id ? GRAN_URL + "?assunto=" + id + "&desatualizada=0&anulada=0" : GRAN_URL; }
 const ICONES = { "portugues": "📖", "raciocinio-logico": "🧩", "direito-constitucional": "⚖️",
   "direito-penal": "🚔", "direito-processual-penal": "🕵️", "legislacao-especial": "📜",
   "informatica": "💻", "saude": "🏃" };
@@ -244,7 +308,8 @@ function viewHoje() {
       const prox = proximaAula(item);
       if (item === "legislacao-especial" && tema) extra += `<div>Tema da semana: <strong>${esc(tema.temas.join(" + "))}</strong></div>`;
       extra += prox
-        ? `<div class="muted pequeno">Próxima aula: ${esc(prox.aula.titulo)} (${fmtMin(prox.aula.duracao_min)}) · ${esc(prox.mod.titulo)}</div>`
+        ? `<div class="muted pequeno">Próxima aula: <a href="${esc(prox.aula.curso_url)}" target="_blank" rel="noopener">${esc(prox.aula.titulo)}</a> (${fmtMin(prox.aula.duracao_min)}) · ${esc(prox.mod.titulo)}</div>` +
+          `<div style="margin-top:.5rem"><a class="btn primario" href="${esc(prox.aula.curso_url)}" target="_blank" rel="noopener">▶ Abrir na RB e estudar</a></div>`
         : `<div class="muted pequeno">Todas as aulas concluídas 🎉 — hora de questões.</div>`;
       if (bloco.minutos >= 60) extra += `<div class="chip">${metodo.teoria_min}min teoria + ${metodo.questoes_min}min questões</div>`;
     } else if (item.startsWith("questoes:")) {
@@ -389,6 +454,10 @@ function atualizarContagem() {
   const n = questoesFiltradas().length, pct = pctAcerto(questoesFiltradas());
   $("#q-contagem").textContent = `${n} questão(ões) neste filtro` + (pct === null ? "" : ` · seu acerto: ${pct}%`);
   $("#q-iniciar").disabled = n === 0;
+  const assunto = $("#q-assunto").value, link = $("#q-gran");
+  if (link) { link.href = granUrl(assunto);
+    link.textContent = assunto && GRAN_ATALHOS[assunto]
+      ? "Mais questões de " + assunto + " no Gran ↗" : "Mais questões no Gran Questões ↗"; }
 }
 function viewQuestoes() {
   if (sessao) return viewSessao();
@@ -413,7 +482,7 @@ function viewQuestoes() {
       </div>
       <p id="q-contagem" class="muted" aria-live="polite"></p>
       <button type="button" id="q-iniciar" class="primario" style="width:100%">Começar sessão</button>
-      <p style="margin:.8rem 0 0"><a class="btn" style="width:100%" href="${GRAN_URL}" target="_blank" rel="noopener">Mais questões no Gran Questões ↗</a></p>
+      <p style="margin:.8rem 0 0"><a class="btn" id="q-gran" style="width:100%" href="${GRAN_URL}" target="_blank" rel="noopener">Mais questões no Gran Questões ↗</a></p>
       <p class="muted pequeno">Volume extra por assunto na sua conta gratuita do Gran.</p>
     </div>`;
   $("#q-disciplina").addEventListener("change", atualizarAssuntos);
