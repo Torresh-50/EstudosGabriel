@@ -1,0 +1,77 @@
+:root{
+  --bg:#f4f6fb; --card:#ffffff; --texto:#17203a; --muted:#5b657d; --borda:#dbe1ee;
+  --primaria:#1d4ed8; --primaria-texto:#ffffff; --ok:#15803d; --ok-bg:#dcfce7;
+  --erro:#b91c1c; --erro-bg:#fee2e2; --aviso:#b45309; --aviso-bg:#fef3c7;
+  --chip:#e8edf8; --sombra:0 1px 4px rgba(20,30,60,.08); --raio:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1420; --card:#1a2132; --texto:#e8ecf6; --muted:#9aa6bf; --borda:#2c3650;
+    --primaria:#3b82f6; --ok:#4ade80; --ok-bg:#14301f; --erro:#f87171; --erro-bg:#3a1a1a;
+    --aviso:#fbbf24; --aviso-bg:#3a2d10; --chip:#232d45; --sombra:none;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--texto);line-height:1.45}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem;max-width:880px;margin:0 auto}
+.topo h1{font-size:1.35rem;margin:0}
+.sub{margin:.15rem 0 0;color:var(--muted);font-size:.9rem}
+.resumo-topo{font-size:.85rem;color:var(--muted);text-align:right;white-space:nowrap}
+.abas{position:sticky;top:0;z-index:10;display:flex;gap:.4rem;overflow-x:auto;padding:.5rem 1rem;background:var(--bg);border-bottom:1px solid var(--borda);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:1 0 auto;min-height:48px;padding:.55rem .9rem;border:1px solid var(--borda);border-radius:999px;background:var(--card);color:var(--texto);font-size:1rem;cursor:pointer}
+.aba.ativa{background:var(--primaria);color:var(--primaria-texto);border-color:var(--primaria);font-weight:700}
+.badge{display:inline-block;min-width:1.4em;padding:0 .35em;border-radius:999px;background:var(--erro);color:#fff;font-size:.78em;font-weight:700;text-align:center;vertical-align:middle}
+main{max-width:880px;margin:0 auto;padding:1rem 1rem 2.5rem}
+.carregando{color:var(--muted);text-align:center;padding:2rem 0}
+h2{font-size:1.2rem;margin:.4rem 0 .8rem}
+h3{font-size:1.05rem;margin:1.2rem 0 .5rem}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:1rem;margin-bottom:.8rem;box-shadow:var(--sombra)}
+.muted{color:var(--muted)} .pequeno{font-size:.88rem}
+button,.btn{min-height:48px;padding:.6rem 1rem;border-radius:10px;border:1px solid var(--borda);background:var(--card);color:var(--texto);font-size:1rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:.4rem}
+button.primario,.btn.primario{background:var(--primaria);color:var(--primaria-texto);border-color:var(--primaria);font-weight:700}
+button.perigo{color:var(--erro);border-color:var(--erro)}
+button:disabled{opacity:.55;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--primaria);outline-offset:2px}
+input,select,textarea{width:100%;min-height:48px;padding:.6rem .8rem;border:1px solid var(--borda);border-radius:10px;background:var(--card);color:var(--texto);font-size:1rem;font-family:inherit}
+label{display:block;font-weight:600;margin:.7rem 0 .3rem}
+.barra{height:12px;background:var(--chip);border-radius:999px;overflow:hidden}
+.barra>i{display:block;height:100%;background:var(--primaria);border-radius:999px;transition:width .3s}
+.chip{display:inline-block;padding:.15rem .6rem;border-radius:999px;background:var(--chip);font-size:.82rem;margin:.1rem .2rem .1rem 0}
+.bloco{display:flex;gap:.8rem;align-items:flex-start}
+.bloco .letra{flex:0 0 44px;height:44px;border-radius:12px;background:var(--primaria);color:var(--primaria-texto);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+.bloco .corpo{flex:1;min-width:0}
+.bloco h3{margin:0 0 .2rem}
+.check{display:flex;align-items:center;gap:.6rem;margin-top:.6rem;font-weight:600;cursor:pointer}
+.check input{width:26px;height:26px;min-height:26px;accent-color:var(--primaria)}
+.grade-semana{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem}
+.dia-grade{border:1px solid var(--borda);border-radius:10px;padding:.6rem;background:var(--card)}
+.dia-grade.hoje{border-color:var(--primaria);border-width:2px}
+details.modulo{border:1px solid var(--borda);border-radius:10px;margin:.5rem 0;background:var(--card)}
+details.modulo>summary{padding:.8rem 1rem;cursor:pointer;font-weight:600;min-height:48px}
+.aula{display:flex;gap:.7rem;align-items:flex-start;padding:.7rem 1rem;border-top:1px solid var(--borda)}
+.aula .info{flex:1;min-width:0}
+.aula .titulo{font-weight:600}
+.aula.concluida .titulo{text-decoration:line-through;color:var(--muted)}
+.status{flex:0 0 auto;min-width:118px;font-size:.9rem}
+.status.pendente{color:var(--muted)}
+.status.estudando{background:var(--aviso-bg);color:var(--aviso);border-color:var(--aviso)}
+.status.concluida{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}
+.linha{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.linha>*{flex:1}
+.linha>.fixo{flex:0 0 auto}
+.alternativa{display:block;width:100%;text-align:left;margin:.5rem 0;justify-content:flex-start;min-height:56px}
+.alternativa.certa{background:var(--ok-bg);border-color:var(--ok);color:var(--texto);font-weight:700}
+.alternativa.errada{background:var(--erro-bg);border-color:var(--erro);color:var(--texto);font-weight:700}
+.comentario{border-left:4px solid var(--primaria);background:var(--chip);border-radius:0 10px 10px 0;padding:.8rem 1rem;margin:.8rem 0}
+.texto-apoio{border:1px solid var(--borda);border-radius:10px;padding:.8rem 1rem;margin:.8rem 0;font-style:italic}
+.vencida{color:var(--erro);font-weight:700}
+.hoje-tag{color:var(--aviso);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:.5rem .4rem;border-bottom:1px solid var(--borda)}
+.rodape{max-width:880px;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font-size:.88rem;text-align:center}
+@media (max-width:560px){.resumo-topo{display:none}.status{min-width:104px}}
+.timer-card{text-align:center}
+.timer-display{font-size:3.2rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1;margin:.4rem 0 .8rem}
+.timer-presets button{font-size:.92rem;padding:.5rem .4rem}

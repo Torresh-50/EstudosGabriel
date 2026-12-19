@@ -1,0 +1,2617 @@
+{
+  "versao": "v2",
+  "observacao": "Banco de questões do app de estudos: questões de provas já realizadas (enunciado e gabarito conferidos em fontes oficiais/páginas que reproduzem a prova, comentários próprios) e questões inéditas elaboradas para os assuntos das raízes. Não contém cópias de bancos pagos.",
+  "questoes": [
+    {
+      "id": "q-port-crase-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Emprego do sinal indicativo de crase",
+      "tipo": "certo_errado",
+      "enunciado": "Na frase \"O agente foi à delegacia para registrar a ocorrência\", o emprego do sinal indicativo de crase está correto.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Há fusão da preposição \"a\" (foi a) com o artigo definido \"a\" (a delegacia), o que exige crase.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-port-concordancia-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Concordância verbal",
+      "tipo": "certo_errado",
+      "enunciado": "Na frase \"Haviam muitos candidatos na fila do concurso\", a concordância verbal está correta.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "O verbo \"haver\" com sentido de existir é impessoal e fica na 3ª pessoa do singular: \"Havia muitos candidatos\".",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-rl-negacao-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Negações",
+      "tipo": "certo_errado",
+      "enunciado": "A negação da proposição \"Todos os policiais são concursados\" é \"Nenhum policial é concursado\".",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "A negação de \"todos\" é \"pelo menos um não\": \"Algum policial não é concursado\".",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-rl-proposicoes-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Proposições e conectivos",
+      "tipo": "certo_errado",
+      "enunciado": "A proposição \"Se o agente está de plantão, então ele porta arma\" é falsa apenas quando o agente está de plantão e não porta arma.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "A condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso (V → F).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-const-art5-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-constitucional",
+      "assunto": "Direitos e garantias fundamentais (art. 5º)",
+      "tipo": "certo_errado",
+      "enunciado": "A casa é asilo inviolável do indivíduo, mas nela se pode penetrar, a qualquer hora, em caso de flagrante delito, sem consentimento do morador.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 5º, XI, da CF: exceções à inviolabilidade domiciliar incluem flagrante delito, desastre e prestação de socorro, a qualquer hora; determinação judicial, só durante o dia.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-const-seguranca-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-constitucional",
+      "assunto": "Segurança pública (art. 144)",
+      "tipo": "certo_errado",
+      "enunciado": "Segundo a Constituição Federal, a segurança pública é dever do Estado, direito e responsabilidade de todos.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "É a redação do caput do art. 144 da CF/88.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-ilicitude-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-penal",
+      "assunto": "Ilicitude e suas causas de exclusão",
+      "tipo": "certo_errado",
+      "enunciado": "Quem repele injusta agressão, atual ou iminente, usando moderadamente os meios necessários, age em legítima defesa e não comete crime.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 25 do Código Penal; a legítima defesa exclui a ilicitude (art. 23, II).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-tipicidade-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-penal",
+      "assunto": "Tipicidade",
+      "tipo": "certo_errado",
+      "enunciado": "No conceito analítico de crime adotado majoritariamente no Brasil, crime é fato típico, ilícito e culpável.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Teoria tripartite: tipicidade, ilicitude (antijuridicidade) e culpabilidade.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-proc-inquerito-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Inquérito policial",
+      "tipo": "certo_errado",
+      "enunciado": "Concluído o inquérito policial, a autoridade policial pode determinar o seu arquivamento se entender que não há elementos para a ação penal.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Art. 17 do CPP: a autoridade policial não poderá mandar arquivar autos de inquérito. O arquivamento depende do Ministério Público e do juiz, na forma da lei.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-proc-prisao-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Prisão e liberdade provisória",
+      "tipo": "certo_errado",
+      "enunciado": "A prisão preventiva pode ser decretada como garantia da ordem pública, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal, havendo prova da existência do crime e indício suficiente de autoria.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "São os fundamentos do art. 312 do CPP, com os requisitos do fumus comissi delicti.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-leg-desarmamento-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "legislacao-especial",
+      "assunto": "Estatuto do Desarmamento",
+      "tipo": "certo_errado",
+      "enunciado": "Pelo Estatuto do Desarmamento, posse de arma de fogo é manter a arma no interior da residência ou dependência desta, enquanto porte é transportá-la fora de casa, em regra dependendo de autorização específica.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Posse (art. 12) e porte ilegal (art. 14) são crimes distintos na Lei 10.826/2003; o porte legal é exceção e depende de autorização.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-leg-mariadapenha-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "legislacao-especial",
+      "assunto": "Lei Maria da Penha",
+      "tipo": "certo_errado",
+      "enunciado": "Nas ações penais relativas à prática de violência doméstica e familiar contra a mulher, é vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 17 da Lei 11.340/2006.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-port-pf2021-08",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 8",
+      "disciplina": "portugues",
+      "assunto": "Sintaxe",
+      "tipo": "certo_errado",
+      "enunciado": "Na oração “Cabia tudo em uma mala só”, o vocábulo “tudo” exerce a função de sujeito.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "“Tudo” é o sujeito de “cabia”: é aquilo que cabia na mala. O verbo está na 3ª pessoa do singular concordando com ele.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-port-pf2021-13",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 13",
+      "disciplina": "portugues",
+      "assunto": "Concordância verbal",
+      "tipo": "certo_errado",
+      "texto_apoio": "Trecho da prova: “Os gastos orçamentários do Estado com as forças da lei e da ordem, principalmente os efetivos policiais e os serviços penitenciários, crescem em todo o planeta.”",
+      "enunciado": "A forma verbal “crescem” está flexionada no plural para concordar com o sujeito composto cujos núcleos são “gastos”, “efetivos” e “serviços”.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "O sujeito de “crescem” é apenas “os gastos orçamentários do Estado”; “efetivos” e “serviços” estão dentro de adjunto/complemento (“com as forças...”, “principalmente os efetivos...”), não são núcleos do sujeito.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-port-pf2021-17",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 17",
+      "disciplina": "portugues",
+      "assunto": "Semântica",
+      "tipo": "certo_errado",
+      "enunciado": "A palavra “idiossincrasias” poderia ser substituída por “compatibilidades” sem prejuízo para a correção gramatical e para os sentidos do texto.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "“Idiossincrasias” são particularidades/características próprias; “compatibilidades” tem sentido diverso e alteraria o texto.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-port-prf2021-13",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 13",
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "tipo": "certo_errado",
+      "texto_apoio": "Texto sobre a história da polícia e o processo civilizador de Norbert Elias: na modernidade, agressividade e emoções passaram a ser contidas, em contraste com a violência franca e desinibida do período medieval.",
+      "enunciado": "Depreende-se do texto que a violência na era medieval era comum e socialmente aceita.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "O texto afirma que, na Europa ocidental, os níveis de violência física declinavam em relação à Idade Média, época em que ela era comum e socialmente permitida.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-port-regencia-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Regência verbal",
+      "tipo": "certo_errado",
+      "enunciado": "Na frase “O policial assistiu o motorista ferido no local do acidente”, o verbo “assistir”, no sentido de prestar socorro, está corretamente empregado como transitivo direto.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "“Assistir” no sentido de ajudar/socorrer é transitivo direto (assistir alguém). Já no sentido de presenciar, é transitivo indireto (assistir a algo).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-port-pontuacao-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Pontuação",
+      "tipo": "certo_errado",
+      "enunciado": "Está correta a pontuação da frase: “O delegado, após analisar as provas, determinou a prisão do suspeito.”",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "A expressão adverbial deslocada “após analisar as provas” está isolada por vírgulas, sem separar sujeito de verbo nem verbo de complemento.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-port-classes-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Classes de palavras",
+      "tipo": "certo_errado",
+      "enunciado": "Na frase “O agente agiu rapidamente para conter o suspeito”, a palavra “rapidamente” é um advérbio de modo.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "“Rapidamente” modifica o verbo “agiu”, indicando o modo da ação: advérbio de modo.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-port-acentuacao-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Acentuação gráfica",
+      "tipo": "certo_errado",
+      "enunciado": "As palavras “órgão”, “polícia” e “juízo” são acentuadas pela mesma regra.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "“Órgão” é paroxítona terminada em ditongo; “polícia” e “juízo” têm acento por hiato com i tônico. Regras diferentes.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-port-crase-02",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo FGV",
+      "disciplina": "portugues",
+      "assunto": "Emprego do sinal indicativo de crase",
+      "tipo": "multipla_escolha",
+      "enunciado": "Assinale a alternativa em que o emprego da crase está correto:",
+      "alternativas": [
+        "Entregou o ofício à Vossa Excelência.",
+        "Chegou à pé ao local da ocorrência.",
+        "Referiu-se à lei que regula a matéria.",
+        "Voltou à casa depois do plantão, sem especificar de quem era a casa.",
+        "Começou à trabalhar cedo."
+      ],
+      "gabarito": 2,
+      "comentario": "Antes de pronome de tratamento “Vossa Excelência” não há crase; “a pé” é locução com palavra masculina; em “referiu-se à lei”, há preposição exigida por “referir-se a” + artigo definido feminino, logo crase.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-port-concordancia-02",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Concordância verbal",
+      "tipo": "certo_errado",
+      "enunciado": "Na frase “Fazem dois anos que ele ingressou na corporação”, a concordância verbal está correta.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "“Fazer” indicando tempo decorrido é impessoal: “Faz dois anos que...”.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-port-sintaxe-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Sintaxe",
+      "tipo": "certo_errado",
+      "enunciado": "Na frase “O relatório foi entregue ao delegado pelo escrivão”, o termo “pelo escrivão” é agente da passiva.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Na voz passiva analítica, quem pratica a ação é o agente da passiva, introduzido por “por” (pelo = por + o).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-port-interpretacao-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "tipo": "certo_errado",
+      "texto_apoio": "Os registros de furtos caíram 10% no último ano. Especialistas alertam, porém, que parte das vítimas deixou de procurar a delegacia, o que pode mascarar o cenário real da criminalidade.",
+      "enunciado": "Infere-se do texto que a queda dos registros não significa, necessariamente, queda da criminalidade real.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Se parte das vítimas não registra, os números oficiais podem cair mesmo sem redução real dos crimes: é a subnotificação.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-port-regencia-02",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo AOCP",
+      "disciplina": "portugues",
+      "assunto": "Regência nominal",
+      "tipo": "multipla_escolha",
+      "enunciado": "Assinale a alternativa correta quanto à regência:",
+      "alternativas": [
+        "Ele é capaz a resolver o caso.",
+        "O candidato está apto a assumir o cargo.",
+        "Ela é favorável com a proposta.",
+        "Estava ansioso de ver o resultado.",
+        "O agente é imune de punição."
+      ],
+      "gabarito": 1,
+      "comentario": "“Apto a” e “favorável a” regem preposição a; “capaz de” rege de; “ansioso por” rege por; “imune a” rege a.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-rl-prf2021-27",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 27",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Porcentagem e regra de três",
+      "tipo": "certo_errado",
+      "texto_apoio": "O espalhamento de uma notícia é proporcional ao percentual que já a conhece multiplicado pelo percentual que ainda não a conhece, com constante k = 1.",
+      "enunciado": "Se, em determinado instante, 30% da população já conhece a notícia, então, nesse instante, o seu espalhamento estaria em patamar superior a 20% por unidade de tempo.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Espalhamento = 0,30 × 0,70 = 0,21, ou seja, 21% por unidade de tempo, acima de 20%.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-rl-prf2021-31",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 31",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Sequências",
+      "tipo": "certo_errado",
+      "texto_apoio": "Numa operação, foram fiscalizados acumuladamente: 20 veículos até o fim da 1ª hora; 60 até a 2ª; 120 até a 3ª; 200 até a 4ª; 300 até a 5ª. O padrão se manteve.",
+      "enunciado": "Mais de 550 veículos terão sido fiscalizados até o fim da sétima hora de realização da operação.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Os acumulados seguem 20, 60, 120, 200, 300... (diferenças 40, 60, 80, 100, 120...). Na 6ª hora: 420; na 7ª: 560, mais de 550.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-rl-pf2021-52",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 52",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Equivalências",
+      "tipo": "certo_errado",
+      "texto_apoio": "P1: Se a fiscalização foi deficiente, as falhas construtivas não foram corrigidas. P2: Se as falhas construtivas foram corrigidas, os mutuários não tiveram prejuízos. P3: A fiscalização foi deficiente. C: Os mutuários tiveram prejuízos.",
+      "enunciado": "A proposição P2 é equivalente a “Se as falhas construtivas não foram corrigidas, os mutuários tiveram prejuízos”.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Isso é a inversa de P2, não equivalente. A equivalente seria a contrapositiva: “Se os mutuários tiveram prejuízos, as falhas não foram corrigidas”.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-rl-pf2021-55",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 55",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Equivalências",
+      "tipo": "certo_errado",
+      "texto_apoio": "P1: Se a fiscalização foi deficiente, as falhas construtivas não foram corrigidas.",
+      "enunciado": "A proposição P1 é equivalente a “Não é verdade que a fiscalização foi deficiente e que as falhas construtivas foram corrigidas”.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "P → ¬Q equivale a ¬(P ∧ Q): a condicional só é falsa com antecedente verdadeiro e consequente falso.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-rl-vunesp-pcsp2022-32",
+      "origem": "prova",
+      "fonte": "Vunesp — Polícia Civil de São Paulo — Escrivão de Polícia, 2022, item/questão 32",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Proposições e conectivos",
+      "tipo": "multipla_escolha",
+      "enunciado": "Considere as afirmações: I. Se Ana é delegada, então Bruno é escrivão. II. Se Carlos é investigador, então Bruno não é escrivão. III. Se Denise é papiloscopista, então Eliane é perita criminal. IV. Se Eliane é perita criminal, então Carlos é investigador. V. Denise é papiloscopista. A partir dessas afirmações, é correto concluir que",
+      "alternativas": [
+        "Carlos não é investigador e Ana é delegada.",
+        "Ana não é delegada ou Bruno é escrivão.",
+        "Bruno é escrivão ou Eliane não é perita criminal.",
+        "Eliane não é perita criminal e Carlos é investigador.",
+        "Se Denise é papiloscopista, então Ana é delegada."
+      ],
+      "gabarito": 1,
+      "comentario": "De V e III, Eliane é perita; de IV, Carlos é investigador; de II, Bruno não é escrivão; de I, Ana não é delegada. Logo, “Ana não é delegada ou Bruno é escrivão” é verdadeira.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-rl-ibfc-pmrn2023-11",
+      "origem": "prova",
+      "fonte": "IBFC — Polícia Militar do Rio Grande do Norte — Soldado (versão C), 2023, item/questão 11",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Diagramas lógicos",
+      "tipo": "multipla_escolha",
+      "enunciado": "Numa academia militar, 38 aspirantes gostam de fazer flexão, 53 gostam de fazer abdominal e 27 gostam das duas modalidades. Nessas condições, o total de aspirantes que gostam de fazer somente uma das duas modalidades é igual a:",
+      "alternativas": [
+        "118",
+        "64",
+        "91",
+        "37",
+        "73"
+      ],
+      "gabarito": 3,
+      "comentario": "Só flexão: 38 − 27 = 11. Só abdominal: 53 − 27 = 26. Total: 11 + 26 = 37.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-rl-ibfc-pmrn2023-12",
+      "origem": "prova",
+      "fonte": "IBFC — Polícia Militar do Rio Grande do Norte — Soldado (versão C), 2023, item/questão 12",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Equivalências",
+      "tipo": "multipla_escolha",
+      "enunciado": "De acordo com o raciocínio lógico proposicional, uma frase que equivale a “Se o oficial faltou ao serviço, então a instrução foi cancelada” é a frase:",
+      "alternativas": [
+        "O oficial não faltou ao serviço ou a instrução não foi cancelada.",
+        "O oficial faltou ao serviço ou a instrução foi cancelada.",
+        "O oficial não faltou ao serviço ou a instrução foi cancelada.",
+        "O oficial faltou ao serviço ou a instrução não foi cancelada.",
+        "O oficial não faltou ao serviço e a instrução foi cancelada."
+      ],
+      "gabarito": 2,
+      "comentario": "P → Q equivale a ¬P ∨ Q: “o oficial não faltou ao serviço ou a instrução foi cancelada”.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-rl-tabela-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Tabela-verdade",
+      "tipo": "certo_errado",
+      "enunciado": "A tabela-verdade de uma proposição composta por 3 proposições simples distintas tem 8 linhas.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Número de linhas = 2ⁿ; com n = 3, são 2³ = 8 linhas.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-rl-negacao-02",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Negações",
+      "tipo": "certo_errado",
+      "enunciado": "A negação de “O agente é pontual e dedicado” é “O agente não é pontual ou não é dedicado”.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Lei de De Morgan: ¬(P ∧ Q) = ¬P ∨ ¬Q.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-rl-sequencia-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Sequências",
+      "tipo": "certo_errado",
+      "enunciado": "Na sequência 2, 6, 12, 20, 30, ..., o próximo termo é 42.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Diferenças: 4, 6, 8, 10; a próxima é 12, logo 30 + 12 = 42.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-rl-porcentagem-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Porcentagem e regra de três",
+      "tipo": "certo_errado",
+      "enunciado": "Se 4 agentes fiscalizam 120 veículos em 2 horas, mantido o ritmo, 6 agentes fiscalizam 180 veículos em 2 horas.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Regra de três direta: 120/4 = 30 veículos por agente em 2h; 6 × 30 = 180.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-rl-combinatoria-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo FGV",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Análise combinatória",
+      "tipo": "multipla_escolha",
+      "enunciado": "De quantas maneiras distintas pode-se escolher uma dupla de agentes entre 5 agentes disponíveis?",
+      "alternativas": [
+        "5",
+        "8",
+        "10",
+        "20",
+        "25"
+      ],
+      "gabarito": 2,
+      "comentario": "Combinação: C(5,2) = 5!/(2!·3!) = 10.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-rl-probabilidade-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Probabilidade básica",
+      "tipo": "certo_errado",
+      "enunciado": "Uma urna tem 3 bolas vermelhas e 2 azuis. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é de 60%.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "3 casos favoráveis em 5 possíveis: 3/5 = 0,6 = 60%.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-const-prf2021-93",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 93",
+      "disciplina": "direito-constitucional",
+      "assunto": "Direitos e garantias fundamentais (art. 5º)",
+      "tipo": "certo_errado",
+      "enunciado": "A manifestação pública em defesa da abolição de crime, por ser considerada incitação à prática de fato criminoso, não está protegida pela liberdade de reunião.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Defender a descriminalização de uma conduta é exercício das liberdades de expressão e de reunião (art. 5º, IV e XVI, da CF), conforme o STF na ADPF 187; não se confunde com incitação ao crime.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-const-prf2021-95",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 95",
+      "disciplina": "direito-constitucional",
+      "assunto": "Nacionalidade",
+      "tipo": "certo_errado",
+      "enunciado": "As hipóteses de perda da nacionalidade brasileira previstas na Constituição Federal de 1988 têm natureza taxativa, de modo que nem mesmo convenções ou tratados internacionais podem ampliá-las.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "As hipóteses de perda da nacionalidade estão no art. 12, § 4º, da CF e são taxativas; tratado não pode criar nova hipótese.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-const-prf2021-96",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 96",
+      "disciplina": "direito-constitucional",
+      "assunto": "Direitos e garantias fundamentais (art. 5º)",
+      "tipo": "certo_errado",
+      "enunciado": "A Constituição Federal de 1988 não garante o direito à escusa de consciência sobre o dever de votar para os maiores de 18 anos de idade e para os menores de 70 anos de idade.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "O art. 5º, VIII, da CF protege a escusa de consciência, inclusive quanto a obrigação legal como o voto, mediante prestação alternativa fixada em lei.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-const-prf2021-97",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 97",
+      "disciplina": "direito-constitucional",
+      "assunto": "Remédios constitucionais",
+      "tipo": "certo_errado",
+      "enunciado": "De acordo com o Supremo Tribunal Federal, não é cabível habeas data para a obtenção de informações a respeito da identidade de responsáveis por agressões e denúncias feitas contra o impetrante.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "O habeas data (art. 5º, LXXII, da CF) serve para conhecer/retificar informações do próprio impetrante em registros públicos, não para identificar terceiros denunciantes.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-const-pf2021-29",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 29",
+      "disciplina": "direito-constitucional",
+      "assunto": "Direitos e garantias fundamentais (art. 5º)",
+      "tipo": "certo_errado",
+      "enunciado": "O tráfico ilícito de entorpecentes é crime inafiançável.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 5º, XLIII, da CF: tráfico ilícito de entorpecentes é inafiançável e insuscetível de graça ou anistia.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-const-pf2021-30",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 30",
+      "disciplina": "direito-constitucional",
+      "assunto": "Nacionalidade",
+      "tipo": "certo_errado",
+      "enunciado": "O traficante naturalizado brasileiro não poderá ser extraditado porque o crime foi praticado depois da naturalização.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Art. 5º, LI, da CF: o naturalizado pode ser extraditado por crime comum anterior à naturalização ou por comprovado envolvimento em tráfico, independentemente de quando ocorreu.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-const-fgv-pcrj2021-34",
+      "origem": "prova",
+      "fonte": "FGV — Polícia Civil do Rio de Janeiro — Inspetor de Polícia, 2021, item/questão 34",
+      "disciplina": "direito-constitucional",
+      "assunto": "Organização do Estado",
+      "tipo": "multipla_escolha",
+      "enunciado": "João, deputado federal, foi denunciado pelo Procurador-Geral da República, perante o Supremo Tribunal Federal, pela prática de crime contra a Administração Pública. Nesse caso, a denúncia:",
+      "alternativas": [
+        "somente poderá ser apreciada mediante prévia autorização da Câmara dos Deputados, o que não afetará o exercício do mandato;",
+        "pode ser livremente apreciada, independentemente de autorização da Câmara dos Deputados, mas esta Casa pode sustar o seu andamento;",
+        "uma vez recebida, acarretará o afastamento automático de João, salvo decisão em contrário da Câmara dos Deputados, tomada por maioria absoluta de votos;",
+        "pressupõe o juízo de admissibilidade da Câmara dos Deputados, o qual, em sendo positivo, permitirá o início do processo criminal em desfavor de João;",
+        "somente poderá ser apreciada mediante prévia autorização do Congresso Nacional, que também pode sustar o seu andamento no momento que lhe pareça adequado."
+      ],
+      "gabarito": 1,
+      "comentario": "Art. 53, § 3º, da CF: recebida a denúncia por crime posterior à diplomação, o STF dá ciência à Câmara, que pode sustar o andamento da ação pelo voto da maioria de seus membros. Não há necessidade de autorização prévia.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-const-principios-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-constitucional",
+      "assunto": "Princípios fundamentais",
+      "tipo": "certo_errado",
+      "enunciado": "São fundamentos da República Federativa do Brasil, entre outros, a soberania, a cidadania e a dignidade da pessoa humana.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 1º, I a III, da CF. Completam a lista os valores sociais do trabalho e da livre iniciativa e o pluralismo político.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-const-art5-02",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-constitucional",
+      "assunto": "Direitos e garantias fundamentais (art. 5º)",
+      "tipo": "certo_errado",
+      "enunciado": "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "É a presunção de inocência do art. 5º, LVII, da CF.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-const-sociais-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-constitucional",
+      "assunto": "Direitos sociais",
+      "tipo": "certo_errado",
+      "enunciado": "São direitos sociais, entre outros, a educação, a saúde, a alimentação, o trabalho e a moradia.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Rol do art. 6º da CF, que inclui ainda transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-const-estado-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-constitucional",
+      "assunto": "Organização do Estado",
+      "tipo": "certo_errado",
+      "enunciado": "A República Federativa do Brasil é formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Redação do art. 1º, caput, da CF. A União é ente federativo, mas não integra essa fórmula de formação.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-const-seguranca-02",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo AOCP",
+      "disciplina": "direito-constitucional",
+      "assunto": "Segurança pública (art. 144)",
+      "tipo": "multipla_escolha",
+      "enunciado": "Assinale a alternativa que indica órgão de segurança pública previsto no art. 144 da Constituição Federal:",
+      "alternativas": [
+        "Guarda municipal",
+        "Agência Brasileira de Inteligência",
+        "Polícia rodoviária federal",
+        "Defensoria Pública",
+        "Ministério Público"
+      ],
+      "gabarito": 2,
+      "comentario": "O art. 144 lista polícia federal, rodoviária federal, ferroviária federal, civis, militares, corpos de bombeiros militares e polícias penais. Guarda municipal é prevista no § 8º, mas não integra o rol de órgãos do caput.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-const-art5-03",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-constitucional",
+      "assunto": "Direitos e garantias fundamentais (art. 5º)",
+      "tipo": "certo_errado",
+      "enunciado": "É livre a manifestação do pensamento, sendo permitido o anonimato.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Art. 5º, IV, da CF: é livre a manifestação do pensamento, vedado o anonimato.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-prf2021-100",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 100",
+      "disciplina": "direito-penal",
+      "assunto": "Crimes contra a fé pública",
+      "tipo": "certo_errado",
+      "texto_apoio": "Em blitz em rodovia federal, o policial constatou alteração no chassi do veículo fiscalizado; o condutor ofereceu grande quantia em dinheiro para ser liberado.",
+      "enunciado": "A remarcação de novo número no chassi e a falsificação do certificado de registro do veículo caracterizam crime único de falsificação de documento público.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Remarcar chassi é adulteração de sinal identificador de veículo (art. 311 do CP); falsificar o certificado é falsificação de documento público (art. 297 do CP). São crimes distintos.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-penal-prf2021-102",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 102",
+      "disciplina": "direito-penal",
+      "assunto": "Crimes contra a administração pública",
+      "tipo": "certo_errado",
+      "texto_apoio": "Em blitz em rodovia federal, o condutor ofereceu grande quantia em dinheiro ao policial para ser liberado de imediato.",
+      "enunciado": "Ao oferecer dinheiro para ser irregularmente liberado da blitz, o condutor praticou o crime de corrupção ativa.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Oferecer vantagem indevida a funcionário público para determiná-lo a praticar/omitir ato de ofício é corrupção ativa (art. 333 do CP), consumada com a oferta.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-prf2021-103",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 103",
+      "disciplina": "direito-penal",
+      "assunto": "Teoria do crime — tentativa",
+      "tipo": "certo_errado",
+      "texto_apoio": "Em blitz, o condutor ofereceu dinheiro ao policial para ser liberado.",
+      "enunciado": "Se o policial não aceitar o dinheiro oferecido, a conduta da pessoa deve ser punida na modalidade tentada.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "A corrupção ativa (art. 333 do CP) consuma-se com o oferecimento da vantagem, independentemente da aceitação pelo funcionário.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-penal-prf2021-104",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 104",
+      "disciplina": "direito-penal",
+      "assunto": "Teoria do crime — crime impossível",
+      "tipo": "certo_errado",
+      "enunciado": "A adulteração grosseira do chassi do veículo não caracteriza crime impossível.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Mesmo grosseira, a adulteração pode enganar terceiros e não torna impossível a consumação; crime impossível (art. 17 do CP) exige ineficácia absoluta do meio ou impropriedade absoluta do objeto.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-penal-pf2021-32",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 32",
+      "disciplina": "direito-penal",
+      "assunto": "Crimes contra a administração pública",
+      "tipo": "certo_errado",
+      "enunciado": "A consumação do delito de descaminho independe do esgotamento da via administrativa.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "O descaminho (art. 334 do CP) consuma-se com a entrada/saída da mercadoria sem o pagamento do tributo, sem exigir decisão administrativa definitiva.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-penal-fcc-trt20-2024-22",
+      "origem": "prova",
+      "fonte": "FCC — Tribunal Regional do Trabalho da 20ª Região — Técnico Judiciário, Agente da Polícia Judicial, 2024, item/questão 22",
+      "disciplina": "direito-penal",
+      "assunto": "Crimes contra o patrimônio",
+      "tipo": "multipla_escolha",
+      "enunciado": "Maria, servidora de um TRT, teve o carro subtraído ao parar no semáforo quando se deslocava ao Tribunal, sendo abordada por um indivíduo que lhe apontou uma arma de fogo, subtraindo-lhe o veículo mediante emprego de violência. O caso descrito caracteriza-se como crime de roubo, sendo que o elemento do tipo penal contido na prática criminal acima e que também é encontrado no crime de furto é a",
+      "alternativas": [
+        "redução da possibilidade de resistência da pessoa.",
+        "emprego de violência contra a pessoa, logo depois de subtraída a coisa, a fim de assegurar a impunidade do crime.",
+        "grave ameaça à pessoa.",
+        "subtração da coisa alheia móvel para si ou para outrem.",
+        "violência à pessoa."
+      ],
+      "gabarito": 3,
+      "comentario": "Furto (art. 155 do CP) e roubo (art. 157 do CP) têm em comum a subtração de coisa alheia móvel para si ou para outrem; violência e grave ameaça são elementos só do roubo.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-fgv-pcrj2021-65",
+      "origem": "prova",
+      "fonte": "FGV — Polícia Civil do Rio de Janeiro — Inspetor de Polícia, 2021, item/questão 65",
+      "disciplina": "direito-penal",
+      "assunto": "Crimes contra o patrimônio",
+      "tipo": "multipla_escolha",
+      "enunciado": "Hermes, funcionário de uma empresa expressa de correspondência, documentos e objetos, que oferece ainda serviços de logística, recebe da empresa um automóvel para fazer as entregas, sendo autorizado a permanecer com o veículo fora do horário do expediente, fazendo a locomoção entre sua residência e o trabalho e vice-versa. Durante o período da pandemia, com a diminuição da circulação de pessoas, Hermes vende o veículo para Apollo, terceiro de boa-fé, permanecendo com o valor recebido para despesas pessoais e aquisição de itens do seu interesse. Hermes deverá responder por:",
+      "alternativas": [
+        "furto simples;",
+        "furto mediante fraude;",
+        "peculato-furto;",
+        "peculato-desvio;",
+        "apropriação indébita."
+      ],
+      "gabarito": 4,
+      "comentario": "Hermes tinha a posse lícita do veículo e passou a agir como dono ao vendê-lo: apropriação indébita (art. 168 do CP). Não é furto (sem subtração) nem peculato (não é funcionário público).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-penal-fcc-trt18-2023-45",
+      "origem": "prova",
+      "fonte": "FCC — Tribunal Regional do Trabalho da 18ª Região (GO) — Técnico Judiciário, Agente da Polícia Judicial, 2023, item/questão 45",
+      "disciplina": "direito-penal",
+      "assunto": "Crimes contra a administração pública",
+      "tipo": "multipla_escolha",
+      "enunciado": "Considere os seguintes tipos penais, relativos aos crimes contra a administração: 1. Prevaricação; 2. Peculato; 3. Concussão; 4. Corrupção passiva. a. Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio. b. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida. c. Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem. d. Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal. A correta correlação entre os tipos penais e os crimes é:",
+      "alternativas": [
+        "1-b − 2-d − 3-a − 4-c.",
+        "1-d − 2-b − 3-c − 4-a.",
+        "1-a − 2-d − 3-b − 4-c.",
+        "1-d − 2-b − 3-a − 4-c.",
+        "1-d − 2-a − 3-b − 4-c."
+      ],
+      "gabarito": 4,
+      "comentario": "Prevaricação = d (art. 319 do CP); peculato = a (art. 312); concussão = b, exigir (art. 316); corrupção passiva = c, solicitar/receber (art. 317).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-penal-principios-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-penal",
+      "assunto": "Princípios do Direito Penal",
+      "tipo": "certo_errado",
+      "enunciado": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Princípio da legalidade/anterioridade: art. 5º, XXXIX, da CF e art. 1º do CP.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-concurso-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-penal",
+      "assunto": "Concurso de pessoas",
+      "tipo": "certo_errado",
+      "enunciado": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Redação do art. 29, caput, do CP.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-penas-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo FGV",
+      "disciplina": "direito-penal",
+      "assunto": "Penas",
+      "tipo": "multipla_escolha",
+      "enunciado": "Assinale a alternativa que indica pena privativa de liberdade prevista no Código Penal:",
+      "alternativas": [
+        "Prisão simples",
+        "Reclusão",
+        "Advertência",
+        "Suspensão de direitos políticos",
+        "Perda de bens"
+      ],
+      "gabarito": 1,
+      "comentario": "Art. 32 do CP: penas privativas de liberdade (reclusão e detenção), restritivas de direitos e multa. Prisão simples é da Lei de Contravenções Penais.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-pessoa-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-penal",
+      "assunto": "Crimes contra a pessoa",
+      "tipo": "certo_errado",
+      "enunciado": "Matar alguém por motivo fútil qualifica o homicídio.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 121, § 2º, II, do CP: homicídio qualificado pelo motivo fútil.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-penal-culpabilidade-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-penal",
+      "assunto": "Culpabilidade",
+      "tipo": "certo_errado",
+      "enunciado": "É isento de pena o agente que, por doença mental, era ao tempo da ação inteiramente incapaz de entender o caráter ilícito do fato.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Inimputabilidade por doença mental: art. 26, caput, do CP.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-proc-prf2021-105",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 105",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Provas — busca e apreensão",
+      "tipo": "certo_errado",
+      "texto_apoio": "Em abordagem, constatada rasura na CNH do condutor, o policial rodoviário fez busca no veículo, apreendeu mercadoria proibida e deu voz de prisão por crime de ação penal pública.",
+      "enunciado": "A busca e a apreensão no veículo foram ilícitas, já que o policial as realizou sem autorização judicial.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Havendo fundada suspeita de que o veículo ocultava objetos de crime, a busca pessoal/veicular independe de mandado (art. 244 do CPP); no caso, ainda havia mercadoria proibida e flagrante.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-proc-prf2021-106",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 106",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Prisão em flagrante",
+      "tipo": "certo_errado",
+      "texto_apoio": "Em abordagem, constatada rasura na CNH e apreendida mercadoria proibida no veículo, o policial deu voz de prisão ao condutor.",
+      "enunciado": "A situação caracteriza flagrante próprio e, em até vinte e quatro horas após a realização da prisão, deverá ser entregue a nota de culpa ao preso.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Preso cometendo/ao acabar de cometer a infração é flagrante próprio (art. 302, I e II, do CPP); a nota de culpa deve ser entregue em até 24 horas (art. 306, § 2º, do CPP).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-proc-prf2021-108",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 108",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Provas — prova testemunhal",
+      "tipo": "certo_errado",
+      "enunciado": "O policial poderá ser arrolado como testemunha, caso em que seu depoimento terá valor probatório superior ao do interrogatório do condutor.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "O policial pode testemunhar, mas não há hierarquia legal entre provas: o juiz valora livremente o conjunto probatório (art. 155 do CPP).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-proc-prf2021-109",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 109",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Prisão em flagrante",
+      "tipo": "certo_errado",
+      "enunciado": "A prisão do condutor é uma espécie de prisão provisória, dispensa a expedição de mandado e o policial deve exigir o recibo de entrega do preso.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "A prisão em flagrante é prisão provisória/cautelar, dispensa mandado (art. 5º, LXI, da CF) e quem entrega o preso deve exigir recibo (art. 304, § 3º, do CPP, quanto à nota de culpa/recibo na condução).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-proc-pf2021-31",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 31",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Provas — cadeia de custódia",
+      "tipo": "certo_errado",
+      "enunciado": "Armazenamento consiste no procedimento de embalar, de forma individualizada, cada vestígio coletado, de acordo com suas características físicas, químicas e biológicas, para análise posterior.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Isso é o acondicionamento (art. 158-B, V, do CPP). Armazenamento é guardar o vestígio acondicionado em condições adequadas, vinculado ao número do caso (art. 158-B, VII).",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-proc-pf2021-33",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 33",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Prisão em flagrante",
+      "tipo": "certo_errado",
+      "enunciado": "Caracteriza-se como flagrante preparado a situação em que os policiais provocam ou induzem o cometimento do crime pelo agente.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "No flagrante preparado/provocado, a polícia induz o agente ao crime tornando impossível sua consumação: é crime impossível (Súmula 145 do STF).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-proc-aocp-pcpa2021-30",
+      "origem": "prova",
+      "fonte": "Instituto AOCP — Polícia Civil do Pará — Escrivão de Polícia Civil, 2021, item/questão 30",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Inquérito policial",
+      "tipo": "multipla_escolha",
+      "enunciado": "Em se tratando do inquérito policial brasileiro, assinale a alternativa correta.",
+      "alternativas": [
+        "O inquérito policial regrado no Código de Processo Penal também pode ser presidido pela autoridade tributária.",
+        "A natureza do inquérito policial brasileiro é acusatória, sendo válido o direito ao contraditório.",
+        "A parte que for vítima de eventual ato ilícito não pode apresentar notícia de crime diretamente à delegacia por meio de advogado privado.",
+        "O indiciamento configura etapa do inquérito policial que oficializa a existência do primeiro indício material do delito.",
+        "Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la."
+      ],
+      "gabarito": 4,
+      "comentario": "Art. 5º, § 5º, do CPP: nos crimes de ação privada, a autoridade policial só procede a inquérito a requerimento de quem tenha qualidade para intentá-la. O inquérito é presidido por delegado, é inquisitivo e a vítima pode noticiar o crime.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-proc-idecan-pcce2021-inspetor",
+      "origem": "prova",
+      "fonte": "Idecan — Polícia Civil do Ceará — Inspetor de Polícia Civil, 2021, item/questão —",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Princípios do processo penal",
+      "tipo": "multipla_escolha",
+      "enunciado": "A doutrina determina que princípios são as regras primeiras; são as premissas de todo um sistema de dogmática jurídico-processual penal. Parte da doutrina aponta esse princípio como o escopo primordial do processo penal. Trata-se dos elementos probatórios lícitos juntados aos autos do processo para serem apreciados pelo juiz e valorados no ato da sentença, a fim de se determinar quem foi de encontro ao comando da norma e por que o fez. Pela narrativa acima, estamos diante de qual princípio processual?",
+      "alternativas": [
+        "Publicidade.",
+        "Presunção de inocência.",
+        "Verdade processual.",
+        "Razoabilidade de duração do processo.",
+        "Favor rei."
+      ],
+      "gabarito": 2,
+      "comentario": "Buscar a verdade dos fatos a partir das provas lícitas dos autos é o princípio da verdade processual (real/material).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-proc-acao-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Ação penal",
+      "tipo": "certo_errado",
+      "enunciado": "A ação penal pública é promovida pelo Ministério Público, mediante denúncia.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 24 do CPP e art. 129, I, da CF.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-proc-competencia-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Jurisdição e competência",
+      "tipo": "certo_errado",
+      "enunciado": "Em regra, a competência é determinada pelo lugar em que se consumou a infração.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 70, caput, do CPP: competência pelo lugar da consumação (teoria do resultado).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-proc-sujeitos-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo FGV",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Sujeitos processuais",
+      "tipo": "multipla_escolha",
+      "enunciado": "Assinale a alternativa que indica sujeito processual com função de acusação na ação penal pública:",
+      "alternativas": [
+        "Ministério Público",
+        "Delegado de polícia",
+        "Juiz de direito",
+        "Oficial de justiça",
+        "Perito criminal"
+      ],
+      "gabarito": 0,
+      "comentario": "Na ação penal pública, o Ministério Público é o titular da acusação (art. 129, I, da CF).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-proc-provas-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Provas",
+      "tipo": "certo_errado",
+      "enunciado": "São inadmissíveis, no processo, as provas obtidas por meios ilícitos.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 5º, LVI, da CF e art. 157 do CPP.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-proc-inquerito-02",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "direito-processual-penal",
+      "assunto": "Inquérito policial",
+      "tipo": "certo_errado",
+      "enunciado": "O inquérito policial é indispensável para o oferecimento da denúncia pelo Ministério Público.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "O inquérito é dispensável: havendo elementos suficientes de outras fontes, o MP pode denunciar sem ele (arts. 27 e 39, § 5º, do CPP).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-leg-prf2021-110",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 110",
+      "disciplina": "legislacao-especial",
+      "assunto": "Crimes hediondos",
+      "tipo": "certo_errado",
+      "enunciado": "Caso três pessoas associadas, com divisão de tarefas, subtraiam substância explosiva, estará configurado crime hediondo.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "A subtração de substância explosiva, por si, não está no rol taxativo de crimes hediondos do art. 1º da Lei 8.072/1990.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-leg-prf2021-111",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 111",
+      "disciplina": "legislacao-especial",
+      "assunto": "Abuso de autoridade",
+      "tipo": "certo_errado",
+      "enunciado": "Qualquer agente público, ainda que não seja servidor e não perceba remuneração, pode ser sujeito ativo do crime de abuso de autoridade.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 2º da Lei 13.869/2019: sujeito ativo é qualquer agente público, servidor ou não, ainda que sem remuneração.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-leg-prf2021-112",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 112",
+      "disciplina": "legislacao-especial",
+      "assunto": "Identificação criminal",
+      "tipo": "certo_errado",
+      "enunciado": "Mesmo em caso de apresentação do documento de identificação civil, é possível a identificação criminal em caso de constar de registros policiais o uso de outros nomes ou diferentes qualificações.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "É hipótese do art. 3º, II, da Lei 12.037/2009, exceção à regra de que o civilmente identificado não se submete à identificação criminal.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-leg-prf2021-113",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 113",
+      "disciplina": "legislacao-especial",
+      "assunto": "Lei de Drogas",
+      "tipo": "certo_errado",
+      "enunciado": "Entre as atividades de prevenção do uso indevido de drogas, está o fortalecimento da autonomia e da responsabilidade individual em relação ao uso indevido dessas substâncias ilícitas.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "É princípio/atividade de prevenção previsto no art. 19, III, da Lei 11.343/2006.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-leg-prf2021-114",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 114",
+      "disciplina": "legislacao-especial",
+      "assunto": "Estatuto do Desarmamento",
+      "tipo": "certo_errado",
+      "enunciado": "Conduzir arma de fogo, no exercício de atividade comercial, sem autorização, configura comércio ilegal de arma de fogo.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 17 da Lei 10.826/2003: vender, entregar ou fornecer arma de fogo, acessório ou munição sem autorização, no exercício de atividade comercial ou industrial, é comércio ilegal de arma de fogo.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-leg-prf2021-115",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Rodoviária Federal — Policial Rodoviário Federal, 2021, item/questão 115",
+      "disciplina": "legislacao-especial",
+      "assunto": "Tortura",
+      "tipo": "certo_errado",
+      "enunciado": "Praticam o crime de tortura policiais rodoviários federais que, dentro de um posto policial, submetem o autor de crime a sofrimento físico, independentemente de sua intensidade.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "A tortura exige intenso sofrimento físico ou mental e finalidade específica (art. 1º da Lei 9.455/1997); sofrimento de qualquer intensidade, sem finalidade, não basta.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-leg-pf2021-34",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Agente, 2021, item/questão 34",
+      "disciplina": "legislacao-especial",
+      "assunto": "Lei de Drogas",
+      "tipo": "certo_errado",
+      "enunciado": "Determinada pessoa foi presa em flagrante delito, porque estava, no território brasileiro, próximo à região de fronteira com determinado país da América do Sul, transportando uma grande quantidade de drogas. Nessa situação, a configuração do tráfico transnacional depende da comprovação da transposição da fronteira, hipótese em que a pena poderá aumentar.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Para a causa de aumento da transnacionalidade (art. 40, I, da Lei 11.343/2006), basta a comprovação da destinação/origem internacional da droga, sem necessidade de efetiva transposição da fronteira (Súmula 607 do STJ).",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-leg-fcc-trt20-2024-26",
+      "origem": "prova",
+      "fonte": "FCC — Tribunal Regional do Trabalho da 20ª Região — Técnico Judiciário, Agente da Polícia Judicial, 2024, item/questão 26",
+      "disciplina": "legislacao-especial",
+      "assunto": "Abuso de autoridade",
+      "tipo": "multipla_escolha",
+      "enunciado": "Em interrogatório de determinado réu que decidiu exercer o direito ao silêncio, manifestando-se expressamente na audiência, prosseguiu-se no interrogatório com o direcionamento verbal das perguntas, formulando-as uma a uma, e registrando-se em cada uma delas a manifestação do réu, repetindo-se que iria permanecer em silêncio. Havendo a insistência do Magistrado para que respondesse, tal conduta, em tese,",
+      "alternativas": [
+        "configura crime específico de coação no curso do processo, mas não configura crime de abuso de autoridade.",
+        "configura crime de fraude processual, sem alcançar a seara de abuso de autoridade.",
+        "está de acordo com as técnicas de interrogatório e não configura crime.",
+        "configura crime de abuso de autoridade, com previsão de detenção de 1 a 4 anos e multa.",
+        "configura crime de abuso de autoridade, com pena de detenção de até 6 meses, sem previsão de multa."
+      ],
+      "gabarito": 3,
+      "comentario": "Prosseguir o interrogatório de quem invocou o direito ao silêncio é crime de abuso de autoridade do art. 15, parágrafo único, I, da Lei 13.869/2019, com detenção de 1 a 4 anos e multa.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-leg-fcc-trt18-2023-44",
+      "origem": "prova",
+      "fonte": "FCC — Tribunal Regional do Trabalho da 18ª Região (GO) — Técnico Judiciário, Agente da Polícia Judicial, 2023, item/questão 44",
+      "disciplina": "legislacao-especial",
+      "assunto": "Juizados Especiais Criminais",
+      "tipo": "multipla_escolha",
+      "enunciado": "Para efeito da Lei nº 9.099/1995, consideram-se infrações penais de menor potencial ofensivo as contravenções penais e os crimes que a lei comine pena máxima não superior a",
+      "alternativas": [
+        "4 anos, somente se não cumulada com multa.",
+        "2 anos, cumulada ou não com multa.",
+        "2 anos, somente se não cumulada com multa.",
+        "3 anos, cumulada ou não com multa.",
+        "4 anos, cumulada ou não com multa."
+      ],
+      "gabarito": 1,
+      "comentario": "Art. 61 da Lei 9.099/1995: contravenções e crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-leg-fundatec-pcrs2018-mariadapenha",
+      "origem": "prova",
+      "fonte": "Fundatec — Polícia Civil do Rio Grande do Sul — Escrivão e Inspetor de Polícia, 2018, item/questão —",
+      "disciplina": "legislacao-especial",
+      "assunto": "Lei Maria da Penha",
+      "tipo": "multipla_escolha",
+      "enunciado": "A Lei Maria da Penha cria mecanismos para coibir a violência doméstica e familiar, conferindo proteção diferenciada ao gênero tido como vulnerável quando inserido em situações legais específicas elencadas na Lei nº 11.340/2006. Considerando a citada lei especial, assinale a alternativa INCORRETA.",
+      "alternativas": [
+        "Segundo leitura estrita da lei em análise, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial.",
+        "Embora haja decisões isoladas admitindo a aplicação da Lei Maria da Penha a favor de homens, pode-se dizer que a incidência da citada lei está condicionada à presença de 3 (três) pressupostos não alternativos, quais sejam: sujeito passivo mulher; prática de violência física, psicológica, sexual, patrimonial ou moral; violência dolosa praticada no âmbito da unidade doméstica, no âmbito da família, ou em qualquer relação íntima de afeto.",
+        "Para a caracterização da violência doméstica e familiar contra a mulher, não é necessário que a violência seja perpetrada por pessoas de sexo diverso.",
+        "Confirmando a discricionariedade dispensada ao trabalho investigatório da autoridade policial, prevê a Lei Maria da Penha que a autoridade policial deve colher todas as provas que servirem para o esclarecimento do fato e de suas circunstâncias.",
+        "As relações pessoais enunciadas na Lei em comento independem de orientação sexual."
+      ],
+      "gabarito": 3,
+      "comentario": "A alternativa D atribui à Lei Maria da Penha o dever de colher todas as provas, que é regra do CPP (art. 6º, III), não da Lei 11.340/2006. As demais reproduzem os arts. 5º e 7º da lei.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q-leg-eca-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "legislacao-especial",
+      "assunto": "ECA",
+      "tipo": "certo_errado",
+      "enunciado": "Considera-se criança, para os efeitos do Estatuto da Criança e do Adolescente, a pessoa até doze anos de idade incompletos.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 2º do ECA (Lei 8.069/1990): criança até 12 anos incompletos; adolescente, de 12 a 18 anos.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q-leg-idoso-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "legislacao-especial",
+      "assunto": "Estatuto da Pessoa Idosa",
+      "tipo": "certo_errado",
+      "enunciado": "É assegurada a prioridade especial aos maiores de oitenta anos, atendendo-se suas necessidades sempre preferencialmente em relação aos demais idosos.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Art. 3º, § 2º, da Lei 10.741/2003 (Estatuto da Pessoa Idosa).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q-leg-orgcrim-01",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo FGV",
+      "disciplina": "legislacao-especial",
+      "assunto": "Organizações criminosas",
+      "tipo": "multipla_escolha",
+      "enunciado": "Assinale a alternativa que indica o número mínimo de pessoas para a configuração de organização criminosa, segundo a Lei nº 12.850/2013:",
+      "alternativas": [
+        "2 pessoas",
+        "4 pessoas",
+        "3 pessoas",
+        "5 pessoas",
+        "6 pessoas"
+      ],
+      "gabarito": 1,
+      "comentario": "Art. 1º, § 1º, da Lei 12.850/2013: associação de 4 ou mais pessoas, estruturalmente ordenada e com divisão de tarefas.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-port-01",
+      "origem": "prova",
+      "fonte": "Instituto AOCP — PC-ES — Investigador de Polícia, 2019, questão 6",
+      "disciplina": "portugues",
+      "assunto": "Coesão textual",
+      "tipo": "multipla_escolha",
+      "enunciado": "Assinale a alternativa cujo conectivo relaciona corretamente as seguintes frases, preservando-lhes o sentido: “Não deixe luzes acesas durante o dia. Isso significa que não há ninguém em casa.”",
+      "alternativas": [
+        "Porque.",
+        "Embora.",
+        "Também.",
+        "Contudo.",
+        "Portanto."
+      ],
+      "gabarito": 0,
+      "comentario": "A segunda frase explica o motivo da recomendação: não deixe luzes acesas porque isso sinaliza casa vazia. Embora/contudo indicariam oposição; também, adição; portanto, conclusão, que inverteria a relação.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-port-02",
+      "origem": "prova",
+      "fonte": "Cebraspe — Polícia Federal — Papiloscopista Policial Federal, 2021, item 16",
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "tipo": "certo_errado",
+      "texto_apoio": "Texto de Bauman (resumo): cresce rapidamente, em quase todos os países, o número de pessoas presas ou aguardando sentença; ao final, afirma-se que esse rápido crescimento parece fenômeno universal na parte mais desenvolvida do mundo.",
+      "enunciado": "Na argumentação do texto, a informação de que cresce rapidamente em quase todos os países o número de pessoas na prisão coaduna-se com a de que o rápido crescimento parece ser um fenômeno universal na ponta mais desenvolvida do mundo.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "As duas passagens convergem: ambas descrevem o crescimento da população prisional como amplo e disseminado. Logo, coadunam-se.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-port-03",
+      "origem": "prova",
+      "fonte": "Instituto AOCP — PC-ES — Investigador de Polícia, 2019, questão 2",
+      "disciplina": "portugues",
+      "assunto": "Ortografia",
+      "tipo": "multipla_escolha",
+      "enunciado": "A acentuação é de suma importância ao entendimento do texto. Assinale a alternativa em que a retirada dos acentos gráficos não configura erro isoladamente, mas pode gerar alterações no sentido ou na classe das palavras, quando em um texto.",
+      "alternativas": [
+        "Polícia – cópias.",
+        "Telefônico – está.",
+        "Residência – dê.",
+        "Domésticos – catálogo.",
+        "Responsável – possível."
+      ],
+      "gabarito": 0,
+      "comentario": "Sem acento, polícia vira policia (verbo policiar) e cópias vira copias (verbo copiar): formas existentes, com outro sentido/classe. Nas demais, a retirada gera grafia inexistente ou erro.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-port-04",
+      "origem": "prova",
+      "fonte": "FCC — Câmara Legislativa do DF (CLDF) — Técnico Legislativo, Secretário, 2018, questão 47",
+      "disciplina": "portugues",
+      "assunto": "Correspondência oficial",
+      "tipo": "multipla_escolha",
+      "enunciado": "Aviso e ofício são modalidades de correspondência oficial muito parecidas. A única diferença entre elas é que",
+      "alternativas": [
+        "o ofício não pode tratar de matéria sigilosa e deve ser imediatamente publicado no Diário Oficial.",
+        "o aviso é prerrogativa exclusiva dos ministros do Supremo Tribunal Federal e dos comandantes das Forças Armadas.",
+        "ambos tratam de assuntos oficiais, mas os ofícios podem abordar também assuntos pessoais e familiares das autoridades.",
+        "o aviso é expedido exclusivamente por ministros de Estado para autoridades de mesma hierarquia.",
+        "o ofício deve ser utilizado por pessoas físicas, quando estas se dirigem a titulares de cargos públicos."
+      ],
+      "gabarito": 3,
+      "comentario": "Pela redação oficial clássica cobrada pela banca, o aviso é expedido por ministro de Estado a autoridade de mesma hierarquia; o ofício é usado pelas demais autoridades/órgãos. Correspondência oficial não trata de assuntos pessoais.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-port-05",
+      "origem": "prova",
+      "fonte": "IBFC — PM-RN — Aluno Oficial PM, 2022, questão 3",
+      "disciplina": "portugues",
+      "assunto": "Tipos e gêneros textuais",
+      "tipo": "multipla_escolha",
+      "texto_apoio": "Texto “O copo de café quente do McDonald's” (resumo): parte de uma pergunta sobre processos frívolos, narra o caso de Stella Liebeck (1992) e, com fatos e dados, desfaz a versão difundida do episódio.",
+      "enunciado": "Os gêneros textuais são tipos relativamente estáveis de enunciados, com função social específica e intenções comunicativas características. Assinale a alternativa que caracteriza o gênero textual predominante do texto.",
+      "alternativas": [
+        "Artigo.",
+        "Biografia.",
+        "Decreto.",
+        "Editorial.",
+        "Entrevista."
+      ],
+      "gabarito": 0,
+      "comentario": "O texto informa e argumenta sobre um tema de interesse geral, apoiado em fatos: artigo. Não narra uma vida inteira (biografia), não é ato oficial (decreto), não expressa opinião institucional do veículo (editorial) nem se estrutura em perguntas e respostas (entrevista).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-port-06",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Coesão textual",
+      "tipo": "certo_errado",
+      "texto_apoio": "“A equipe apreendeu os documentos na delegacia. Eles foram lacrados e encaminhados à perícia, que os analisará em dez dias.”",
+      "enunciado": "No texto, o pronome “Eles” retoma “os documentos”, e o pronome “os”, em “que os analisará”, também se refere a “os documentos”, garantindo a coesão referencial do trecho.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "Ambos os pronomes, masculinos e no plural, retomam “os documentos”: eles (sujeito de foram lacrados) e os (objeto de analisará). É coesão referencial por pronominalização.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-port-07",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo FGV",
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "tipo": "multipla_escolha",
+      "texto_apoio": "“A redução dos furtos no bairro não decorreu apenas do aumento do policiamento. Comerciantes passaram a registrar todas as ocorrências, inclusive as de pequeno valor, o que permitiu mapear horários e locais mais vulneráveis.”",
+      "enunciado": "De acordo com o texto, o registro sistemático das ocorrências contribuiu para a redução dos furtos porque",
+      "alternativas": [
+        "eliminou a necessidade de policiamento no bairro.",
+        "permitiu identificar padrões de horário e de local das ocorrências.",
+        "fez com que os comerciantes deixassem de ser vítimas de furtos de pequeno valor.",
+        "comprovou que o aumento do policiamento foi ineficaz.",
+        "transferiu aos comerciantes a responsabilidade pela segurança pública."
+      ],
+      "gabarito": 1,
+      "comentario": "O texto atribui ao registro a possibilidade de mapear horários e locais vulneráveis. Ele não elimina o policiamento nem afirma sua ineficácia; apenas diz que a redução não decorreu só dele.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-port-08",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Vunesp",
+      "disciplina": "portugues",
+      "assunto": "Ortografia",
+      "tipo": "multipla_escolha",
+      "enunciado": "Assinale a alternativa em que todas as palavras estão grafadas de acordo com a norma-padrão.",
+      "alternativas": [
+        "excessão, ansioso, privilégio",
+        "exceção, ancioso, privilégio",
+        "exceção, ansioso, previlégio",
+        "exceção, ansioso, privilégio",
+        "excessão, ancioso, previlégio"
+      ],
+      "gabarito": 3,
+      "comentario": "Grafias corretas: exceção (com ç), ansioso (com s, de ansiedade) e privilégio (com i na primeira sílaba).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-port-09",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "portugues",
+      "assunto": "Correspondência oficial",
+      "tipo": "certo_errado",
+      "enunciado": "Em correspondência oficial dirigida a autoridade de hierarquia superior à do remetente, o fecho adequado, segundo o Manual de Redação da Presidência da República, é “Respeitosamente,”; para autoridades de mesma hierarquia ou inferior, usa-se “Atenciosamente,”.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 0,
+      "comentario": "É a regra do Manual: Respeitosamente para autoridades superiores; Atenciosamente para mesma hierarquia ou inferior. São os dois únicos fechos admitidos.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-port-10",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Instituto AOCP",
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "tipo": "multipla_escolha",
+      "texto_apoio": "“Embora o edital previsse prova de informática, muitos candidatos concentraram os estudos apenas nas disciplinas jurídicas. O resultado mostrou que a nota de informática foi decisiva para a classificação final.”",
+      "enunciado": "Infere-se do texto que",
+      "alternativas": [
+        "a prova de informática não estava prevista no edital.",
+        "as disciplinas jurídicas foram as únicas decisivas para a classificação.",
+        "negligenciar uma disciplina prevista no edital pode custar a classificação.",
+        "todos os candidatos estudaram apenas disciplinas jurídicas.",
+        "a nota de informática foi a maior entre todas as disciplinas."
+      ],
+      "gabarito": 2,
+      "comentario": "O contraste entre o foco exclusivo no jurídico e o peso decisivo da informática sustenta a inferência. O texto diz “muitos”, não “todos”, e não compara notas entre disciplinas.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-rl-01",
+      "origem": "prova",
+      "fonte": "FGV — PM-AM — Aluno Soldado da PM, 2021, questão 40",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Operações com conjuntos",
+      "tipo": "multipla_escolha",
+      "enunciado": "Em um grupo de 45 soldados, 27 gostam de marchar e 38 gostam de praticar tiro ao alvo. Sejam X o número de soldados que gostam de marchar e também de praticar tiro ao alvo e Y o número dos que não gostam nem de marchar nem de praticar tiro ao alvo. Nesse caso, é correto afirmar que",
+      "alternativas": [
+        "X é no máximo 20.",
+        "Y é no mínimo 7.",
+        "quando X = 23, tem-se Y = 7.",
+        "quando Y = 7, tem-se X = 20.",
+        "quando Y = 5, tem-se X = 25."
+      ],
+      "gabarito": 4,
+      "comentario": "Pela inclusão-exclusão: 45 − Y = 27 + 38 − X, logo X = Y + 20. Se Y = 5, X = 25. Daí também 20 ≤ X ≤ 27 e 0 ≤ Y ≤ 7.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-rl-02",
+      "origem": "prova",
+      "fonte": "FGV — PM-AC — Aluno Oficial Combatente, 2023, questão 22",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Operações com conjuntos",
+      "tipo": "multipla_escolha",
+      "enunciado": "Dados três conjuntos finitos A, B e C, pode-se afirmar corretamente que (A − B) ∪ (B − C) ∪ (C − A) equivale a",
+      "alternativas": [
+        "(A ∪ B ∪ C)",
+        "(A ∪ B ∪ C) − (A ∩ B ∩ C)",
+        "(A ∩ B ∩ C)",
+        "(A ∪ B ∩ C) − (A ∩ B ∪ C)",
+        "(A ∪ B ∩ C)"
+      ],
+      "gabarito": 1,
+      "comentario": "Um elemento está na expressão se pertence a pelo menos um dos conjuntos, mas não aos três ao mesmo tempo (quem está nos três não está em nenhuma diferença). Isso é (A ∪ B ∪ C) − (A ∩ B ∩ C).",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q2-rl-03",
+      "origem": "prova",
+      "fonte": "FGV — PC-RN — Agente e Escrivão de Polícia Civil Substituto, 2021, questão 25",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Estruturas lógicas e argumentação",
+      "tipo": "multipla_escolha",
+      "enunciado": "Sabe-se que a sentença “Se a camisa é branca, então a calça é branca” é FALSA e a sentença “Se o sapato é preto, então a camisa não é branca” é VERDADEIRA. É correto concluir que:",
+      "alternativas": [
+        "a camisa é branca, a calça não é branca e o sapato não é preto;",
+        "a camisa é branca, a calça não é branca e o sapato é preto;",
+        "a camisa não é branca, a calça é branca e o sapato não é preto;",
+        "a camisa não é branca, a calça é branca e o sapato é preto;",
+        "a camisa não é branca, a calça não é branca e o sapato é preto."
+      ],
+      "gabarito": 0,
+      "comentario": "Condicional falsa só com antecedente verdadeiro e consequente falso: camisa branca e calça não branca. Na segunda, o consequente “camisa não é branca” é falso; para ela ser verdadeira, o antecedente deve ser falso: sapato não é preto.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-rl-04",
+      "origem": "prova",
+      "fonte": "Vunesp — PM-SP — Cabo da Polícia Militar, 2014, questão 39",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Estruturas lógicas e argumentação",
+      "tipo": "multipla_escolha",
+      "enunciado": "Todas as laranjas têm gomos, e algumas laranjas são vermelhas. Os tomates vermelhos não têm gomos. Logo, é possível afirmar corretamente que",
+      "alternativas": [
+        "alguns tomates são laranjas.",
+        "todas as laranjas vermelhas são tomates.",
+        "existem tomates que não têm gomos.",
+        "existem laranjas que não têm gomos.",
+        "nenhum tomate é vermelho."
+      ],
+      "gabarito": 2,
+      "comentario": "Há laranjas vermelhas e tomates vermelhos sem gomos; como toda laranja tem gomos, esses tomates vermelhos existem e não têm gomos. As demais extrapolam ou contradizem as premissas. Nota: a 5ª alternativa foi acrescentada para o formato do banco; na prova original havia 4 alternativas.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-rl-05",
+      "origem": "prova",
+      "fonte": "FGV — PC-SC — Psicólogo Policial Civil, 2024, questão 13",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Análise combinatória",
+      "tipo": "multipla_escolha",
+      "enunciado": "Considere 4 cidades distintas C1, C2, C3 e C4. Entre quaisquer duas há um único caminho que as conecta, exceto entre C2 e C4, entre as quais não há caminho. Um passeio pode passar mais de uma vez pela mesma cidade, e seu tamanho é o número de caminhos percorridos. A quantidade de passeios distintos de tamanho 3 que começam em C1 e terminam em C4 é",
+      "alternativas": [
+        "3.",
+        "4.",
+        "5.",
+        "6.",
+        "7."
+      ],
+      "gabarito": 2,
+      "comentario": "Enumerando: C1-C2-C1-C4, C1-C2-C3-C4, C1-C3-C1-C4, C1-C3-C2-? não chega a C4, C1-C3-C4-? precisa terminar em C4 no 3º passo: C1-C4-C1-C4 e C1-C4-C3-C4. Total: 5 passeios.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "q2-rl-06",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Vunesp",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Operações com conjuntos",
+      "tipo": "multipla_escolha",
+      "enunciado": "Em uma turma de 50 alunos, 28 estudam Português, 22 estudam Raciocínio Lógico e 10 estudam as duas disciplinas. O número de alunos que não estudam nenhuma das duas é",
+      "alternativas": [
+        "0.",
+        "5.",
+        "10.",
+        "12.",
+        "20."
+      ],
+      "gabarito": 2,
+      "comentario": "Quem estuda pelo menos uma: 28 + 22 − 10 = 40. Logo, nenhuma das duas: 50 − 40 = 10.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-rl-07",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Estruturas lógicas e argumentação",
+      "tipo": "certo_errado",
+      "enunciado": "A negação lógica da proposição “Todos os agentes da equipe são experientes” é “Nenhum agente da equipe é experiente”.",
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "gabarito": 1,
+      "comentario": "Negar “todos são” é afirmar que existe pelo menos um que não é: “Algum agente da equipe não é experiente”. “Nenhum é” é mais forte que a negação.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-rl-08",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo FGV",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Probabilidade básica",
+      "tipo": "multipla_escolha",
+      "enunciado": "Uma urna contém 4 bolas vermelhas e 6 bolas azuis, todas iguais exceto pela cor. Retirando-se uma bola ao acaso, a probabilidade de ela ser vermelha é de",
+      "alternativas": [
+        "20%.",
+        "30%.",
+        "40%.",
+        "50%.",
+        "60%."
+      ],
+      "gabarito": 2,
+      "comentario": "Casos favoráveis: 4; casos possíveis: 10. Probabilidade = 4/10 = 40%.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q2-rl-09",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo Vunesp",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Diagramas lógicos",
+      "tipo": "multipla_escolha",
+      "enunciado": "Considere verdadeiras as afirmações: “Todos os investigadores são servidores públicos” e “Alguns servidores públicos são formados em Direito”. Com base apenas nessas afirmações, é correto concluir que",
+      "alternativas": [
+        "todos os investigadores são formados em Direito.",
+        "alguns investigadores são, necessariamente, formados em Direito.",
+        "nenhum investigador é formado em Direito.",
+        "é possível que nenhum investigador seja formado em Direito.",
+        "todos os formados em Direito são investigadores."
+      ],
+      "gabarito": 3,
+      "comentario": "No diagrama, investigadores estão dentro dos servidores, e os formados em Direito são apenas parte dos servidores, podendo estar fora do círculo dos investigadores. Logo, é possível que nenhum investigador seja formado em Direito; nada mais se conclui com certeza.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "q2-rl-10",
+      "origem": "inedita",
+      "fonte": "Questão inédita — estilo FCC",
+      "disciplina": "raciocinio-logico",
+      "assunto": "Análise combinatória",
+      "tipo": "multipla_escolha",
+      "enunciado": "De quantas maneiras distintas é possível formar uma comissão de 3 pessoas a partir de um grupo de 8 candidatos, sem distinção de funções entre os escolhidos?",
+      "alternativas": [
+        "24.",
+        "56.",
+        "112.",
+        "336.",
+        "512."
+      ],
+      "gabarito": 1,
+      "comentario": "Sem ordem, é combinação: C(8,3) = 8·7·6/(3·2·1) = 56.",
+      "dificuldade": "facil"
+    },
+    {
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item II está certo.",
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "assunto": "Poder Executivo",
+      "comentario": "O item I é falso: estados podem prever medida provisória em suas Constituições, observados os princípios da CF (art. 25, caput). O item II reproduz a regra do art. 28, § 1º, e o III, a competência privativa do art. 84, IV, da CF.",
+      "dificuldade": "media",
+      "disciplina": "direito-constitucional",
+      "enunciado": "No que se refere ao Poder Executivo, julgue os próximos itens. I O governador não pode adotar medida provisória, instrumento legislativo de competência privativa do presidente da República. II Ressalvada a posse em virtude de concurso público, o governador perderá o mandato se assumir outro cargo ou função na administração pública direta ou indireta. III Compete privativamente ao presidente da República, no âmbito federal, sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução. Assinale a opção correta.",
+      "fonte": "Cebraspe — SEMA-AM — Analista Ambiental, Especialidade: Jurídico, 2025, questão 50",
+      "gabarito": 3,
+      "id": "q2-const-01",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Poder Executivo",
+      "comentario": "É a literalidade do art. 81, § 1º, da CF. Se a vacância ocorrer nos dois primeiros anos, a eleição é direta, noventa dias depois de aberta a última vaga (art. 81, caput).",
+      "dificuldade": "facil",
+      "disciplina": "direito-constitucional",
+      "enunciado": "Julgue o item a seguir, acerca da sucessão presidencial. Vagando os cargos de presidente e vice-presidente da República nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pelo Congresso Nacional, na forma da lei.",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "gabarito": 0,
+      "id": "q2-const-02",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "Cabe ao Senado Federal suspender a execução de atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa.",
+        "Compete privativamente à Câmara dos Deputados autorizar operações externas de natureza financeira de interesse da União, dos estados, do Distrito Federal e dos municípios.",
+        "Cabe ao Congresso Nacional, com a sanção do presidente da República, dispor sobre a organização e o funcionamento da administração federal, mesmo nos casos em que a disposição não implique aumento de despesa nem a criação ou extinção de órgãos públicos.",
+        "É de competência exclusiva do Congresso Nacional, mediante decreto legislativo, resolver definitivamente sobre tratados, acordos ou atos internacionais que acarretem encargos ou compromissos gravosos ao patrimônio nacional.",
+        "A concessão de anistia, indulto e comutação de penas é de competência do Congresso Nacional, mediante lei sancionada pelo presidente da República."
+      ],
+      "assunto": "Poder Legislativo",
+      "comentario": "A alternativa correta reproduz o art. 49, I, da CF. Sustar atos do Executivo é competência exclusiva do Congresso (art. 49, V); autorizar operações externas financeiras é privativo do Senado (art. 52, V); indulto e comutação são do presidente (art. 84, XII).",
+      "dificuldade": "media",
+      "disciplina": "direito-constitucional",
+      "enunciado": "Com referência às atribuições do Congresso Nacional, da Câmara dos Deputados e do Senado Federal, assinale a opção correta.",
+      "fonte": "Cebraspe — TCE-PR — Conhecimentos Comuns (Todos os Cargos), 2016, questão 12",
+      "gabarito": 3,
+      "id": "q2-const-03",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "A CPI pode ser criada pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para apuração de fato determinado e por prazo certo.",
+        "A CPI pode ser criada mediante requerimento de um quinto dos membros da Casa respectiva, para apuração de fatos indeterminados.",
+        "As conclusões da CPI vinculam o Ministério Público, que fica obrigado a oferecer denúncia contra os investigados.",
+        "A CPI pode decretar a prisão preventiva dos investigados, por possuir poderes de investigação próprios das autoridades judiciais.",
+        "A CPI pode anular atos do Poder Executivo que considere ilegais, independentemente de decisão judicial."
+      ],
+      "assunto": "Poder Legislativo",
+      "comentario": "O art. 58, § 3º, da CF exige requerimento de 1/3 dos membros, fato determinado e prazo certo, e manda encaminhar as conclusões ao Ministério Público para as providências cabíveis, sem vinculá-lo nem autorizar prisão preventiva ou anulação de atos do Executivo.",
+      "dificuldade": "media",
+      "disciplina": "direito-constitucional",
+      "enunciado": "Acerca das comissões parlamentares de inquérito (CPI), assinale a afirmativa correta.",
+      "fonte": "Questão inédita — estilo FGV",
+      "gabarito": 0,
+      "id": "q2-const-04",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Para o cargo de Presidente da República, são condições de elegibilidade, entre outras, ter idade mínima de 35 anos e ter nacionalidade brasileira.",
+        "Para o cargo de Presidente da República, são condições de elegibilidade, entre outras, ter idade mínima de 35 anos e ser brasileiro nato.",
+        "Para o cargo de senador são condições de elegibilidade, entre outras, ter idade mínima de 21 anos e ser brasileiro nato.",
+        "Para o cargo de presidente da Câmara dos Deputados, são condições de elegibilidade, entre outras, ter idade mínima de 30 anos e ter nacionalidade brasileira.",
+        "Para o cargo de vereador, são condições de elegibilidade, entre outras, ter idade mínima de 21 anos e ser brasileiro nato."
+      ],
+      "assunto": "Direitos políticos e partidos",
+      "comentario": "Presidente da República é cargo privativo de brasileiro nato (art. 12, § 3º, I, da CF) e exige idade mínima de 35 anos (art. 14, § 3º, VI, a). Senador também exige 35 anos; vereador, 18 anos (art. 14, § 3º, VI, d).",
+      "dificuldade": "facil",
+      "disciplina": "direito-constitucional",
+      "enunciado": "Considere as normas da Constituição Federal para assinalar a alternativa correta sobre elegibilidade.",
+      "fonte": "IBFC — Polícia Científica-PR — Odontolegista, 2017",
+      "gabarito": 1,
+      "id": "q2-const-05",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Direitos políticos e partidos",
+      "comentario": "O art. 17, II, da CF impõe aos partidos políticos a proibição de recebimento de recursos financeiros de entidade ou governo estrangeiros ou de subordinação a estes, apesar da autonomia prevista no art. 17, § 1º.",
+      "dificuldade": "facil",
+      "disciplina": "direito-constitucional",
+      "enunciado": "Julgue o item a seguir, relativo aos partidos políticos. Em razão da autonomia partidária assegurada pela Constituição Federal, é permitido aos partidos políticos receber recursos financeiros de entidade ou governo estrangeiros, desde que declarados à Justiça Eleitoral.",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "gabarito": 1,
+      "id": "q2-const-06",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Poder constituinte",
+      "comentario": "Não se admite a dupla revisão: o voto direto, secreto, universal e periódico é cláusula pétrea (art. 60, § 4º, II, da CF) e o próprio limite material não pode ser removido por emenda para depois abolir o bem protegido.",
+      "dificuldade": "dificil",
+      "disciplina": "direito-constitucional",
+      "enunciado": "Em relação ao poder constituinte e ao direito intertemporal, julgue o item que se segue. Considere que, por emenda constitucional, tenha sido expressamente revogada a previsão do voto direto, secreto, universal e periódico como cláusula pétrea e que, em seguida, nova emenda tenha estabelecido o voto censitário e aberto. Nessa situação, as mudanças efetivadas, apesar de questionáveis socialmente, estão de acordo com o ordenamento constitucional brasileiro vigente.",
+      "fonte": "Cebraspe — Câmara dos Deputados — Analista Legislativo, Consultor Legislativo Área I, 2014, item sobre poder constituinte e direito intertemporal",
+      "gabarito": 1,
+      "id": "q2-const-07",
+      "origem": "prova",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I, II e III."
+      ],
+      "assunto": "Ordem social",
+      "comentario": "As afirmativas I e II reproduzem os arts. 194 e 196 da CF. A III descreve corretamente a previdência social, de caráter contributivo e filiação obrigatória (art. 201, caput), voltada a segurados e dependentes.",
+      "dificuldade": "facil",
+      "disciplina": "direito-constitucional",
+      "enunciado": "A respeito da Seguridade Social, da Saúde e da Previdência Social, tratadas no Título Da Ordem Social da Constituição Federal de 1988, analise as afirmativas a seguir. I. A Seguridade Social compreende um conjunto integrado de ações de iniciativa dos poderes públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social. II. A Saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas visando à redução do risco de doença e o acesso universal e igualitário a serviços para sua promoção, proteção e recuperação. III. A Previdência Social é um direito social para a proteção dos indivíduos diante de situações inesperadas ou eventos de risco e destina-se a seus beneficiários, que podem ser os segurados ou seus dependentes. Está correto o que se afirma em",
+      "fonte": "FGV — SEMSA Manaus — Assistente em Administração, 2022, questão 59",
+      "gabarito": 4,
+      "id": "q2-const-08",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "É da competência comum dos estados, do Distrito Federal e dos municípios organizar e manter as respectivas polícias civil e militar e o respectivo corpo de bombeiros militar.",
+        "Compete à União, aos estados e ao Distrito Federal estabelecer normas gerais de organização das polícias militares e dos corpos de bombeiros militares, assim como normas sobre seus efetivos, seu material bélico, suas garantias, sua convocação e sua mobilização.",
+        "A organização político-administrativa da República Federativa do Brasil compreende a União, os estados, os territórios federais, o Distrito Federal e os municípios, todos autônomos, nos termos da CF.",
+        "Os estados podem incorporar-se entre si mediante aprovação da população diretamente interessada, por meio de plebiscito, e do Congresso Nacional, por meio de lei complementar.",
+        "É facultado à União, aos estados, ao Distrito Federal e aos municípios subvencionar cultos religiosos ou igrejas e manter com seus representantes relações de aliança e colaboração de interesse público."
+      ],
+      "assunto": "Organização do Estado",
+      "comentario": "A alternativa correta reproduz o art. 18, § 3º, da CF. Territórios federais não são entes federativos autônomos (art. 18, caput e § 2º) e normas gerais sobre polícias militares são competência privativa da União (art. 22, XXI).",
+      "dificuldade": "media",
+      "disciplina": "direito-constitucional",
+      "enunciado": "Com base no disposto na CF, assinale a opção correta acerca da organização político-administrativa do Estado.",
+      "fonte": "Cebraspe — SDS-PE, Polícia Civil — Agente de Polícia, 2016, questão 26",
+      "gabarito": 3,
+      "id": "q2-const-09",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "à polícia militar, apenas.",
+        "à polícia penal, apenas.",
+        "à polícia militar e à polícia civil, respectivamente.",
+        "à polícia civil e à polícia penal, respectivamente.",
+        "à polícia militar e à polícia penal, respectivamente."
+      ],
+      "assunto": "Segurança pública (art. 144)",
+      "comentario": "Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública (art. 144, § 5º, da CF); às polícias penais, a segurança dos estabelecimentos penais (art. 144, § 5º-A).",
+      "dificuldade": "facil",
+      "disciplina": "direito-constitucional",
+      "enunciado": "A preservação da ordem pública e a segurança em estabelecimentos penais competem",
+      "fonte": "Cebraspe — PM-DF (CFO) — Oficial Policial Militar, 2º Tenente, 2025, questão 47",
+      "gabarito": 4,
+      "id": "q2-const-10",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "fato atípico.",
+        "lesão corporal de natureza grave.",
+        "lesão corporal seguida de morte.",
+        "homicídio qualificado pela torpeza.",
+        "lesão corporal simples."
+      ],
+      "assunto": "Crimes contra a pessoa",
+      "comentario": "A morte decorreu de concausa absolutamente independente e imprevisível, sem nexo de imputação com a agressão; afasta-se a lesão seguida de morte do art. 129, § 3º, do CP e resta a lesão corporal simples do art. 129, caput.",
+      "dificuldade": "dificil",
+      "disciplina": "direito-penal",
+      "enunciado": "Durante o carnaval, Alberto supôs que Bruno estaria olhando para sua namorada. Estando sob efeito de álcool, Alberto agrediu Bruno com chutes e joelhadas na região do abdômen, o que ocasionou a queda de Bruno, fazendo-o chocar-se contra o meio-fio da calçada, onde bateu a cabeça, vindo a óbito. No exame pericial, constatou-se que a causa da morte foi hemorragia encefálica em razão da ruptura de um aneurisma cerebral congênito, situação desconhecida tanto pelo autor, como pela vítima e por seus familiares. Nessa situação hipotética, de acordo com o entendimento do STJ, a conduta de Alberto configura",
+      "fonte": "Cebraspe — PC-PE — Delegado de Polícia, 2023, questão 31",
+      "gabarito": 4,
+      "id": "q2-penal-01",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "O juiz deve reduzir a pena de metade se o agente comete o crime sob domínio de violenta emoção, ainda que decorrido longo tempo da provocação da vítima.",
+        "O juiz pode reduzir a pena de um sexto a um terço se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob domínio de violenta emoção, logo em seguida a injusta provocação da vítima.",
+        "O relevante valor moral qualifica o homicídio, elevando a pena para reclusão de doze a trinta anos.",
+        "O privilégio nunca pode coexistir com qualquer qualificadora do homicídio.",
+        "A violenta emoção, por si só, exclui a imputabilidade do agente."
+      ],
+      "assunto": "Crimes contra a pessoa",
+      "comentario": "É o art. 121, § 1º, do CP: redução facultativa de 1/6 a 1/3 nas hipóteses ali previstas, exigindo-se, na violenta emoção, que seja logo em seguida a injusta provocação. A emoção não exclui a imputabilidade (art. 28, I, do CP).",
+      "dificuldade": "media",
+      "disciplina": "direito-penal",
+      "enunciado": "Acerca do homicídio privilegiado, assinale a afirmativa correta.",
+      "fonte": "Questão inédita — estilo FGV",
+      "gabarito": 1,
+      "id": "q2-penal-02",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Crimes contra a pessoa",
+      "comentario": "O art. 143 do CP prevê a retratação isentiva apenas para a calúnia (art. 138) e a difamação (art. 139), não para a injúria (art. 140).",
+      "dificuldade": "facil",
+      "disciplina": "direito-penal",
+      "enunciado": "Julgue o item a seguir, relativo aos crimes contra a honra. O querelado que, antes da sentença, se retrata cabalmente da calúnia, da difamação ou da injúria fica isento de pena.",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "gabarito": 1,
+      "id": "q2-penal-03",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "O sequestro e cárcere privado praticado contra cônjuge ou companheiro é punido com reclusão de dois a cinco anos.",
+        "A ameaça, consistente em prometer causar mal injusto e grave, consuma-se apenas quando a vítima efetivamente sofre o mal prometido.",
+        "O constrangimento ilegal exige, necessariamente, que o agente obtenha vantagem econômica indevida.",
+        "A redução de alguém a condição análoga à de escravo é crime contra o patrimônio, punido somente com multa.",
+        "O sequestro e cárcere privado é crime instantâneo, que se consuma no momento da privação da liberdade, sem prolongamento da consumação."
+      ],
+      "assunto": "Crimes contra a pessoa",
+      "comentario": "O art. 148, § 1º, I, do CP qualifica o sequestro e cárcere privado contra ascendente, descendente, cônjuge ou companheiro, com reclusão de 2 a 5 anos. Ameaça (art. 147) e constrangimento ilegal (art. 146) não exigem, respectivamente, realização do mal nem vantagem econômica.",
+      "dificuldade": "media",
+      "disciplina": "direito-penal",
+      "enunciado": "Assinale a alternativa correta a respeito dos crimes contra a liberdade pessoal.",
+      "fonte": "Questão inédita — estilo Vunesp",
+      "gabarito": 0,
+      "id": "q2-penal-04",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Crimes contra a pessoa",
+      "comentario": "É o art. 133, § 3º, I e II, do CP, que prevê aumento de 1/3 nas duas hipóteses descritas para o abandono de incapaz.",
+      "dificuldade": "media",
+      "disciplina": "direito-penal",
+      "enunciado": "Julgue o item a seguir. No crime de abandono de incapaz, a pena é aumentada de um terço se o abandono ocorre em lugar ermo, e também se o agente é ascendente, descendente, cônjuge, irmão, tutor ou curador da vítima.",
+      "fonte": "Questão inédita — estilo AOCP",
+      "gabarito": 0,
+      "id": "q2-penal-05",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "I e II.",
+        "I e IV.",
+        "II e III.",
+        "I, III e IV.",
+        "II, III e IV."
+      ],
+      "assunto": "Aplicação da lei penal",
+      "comentario": "I decorre do art. 2º, parágrafo único, do CP; II, do art. 4º do CP (tempo do crime = ação ou omissão). O lugar do crime segue a ubiquidade (art. 6º do CP) e, no crime continuado ou permanente, aplica-se a lei mais grave vigente antes da cessação da continuidade ou permanência (Súmula 711 do STF).",
+      "dificuldade": "media",
+      "disciplina": "direito-penal",
+      "enunciado": "A respeito da lei penal no tempo e no espaço, julgue os seguintes itens, tendo como referência o Código Penal e a jurisprudência dos tribunais superiores. I A lei penal mais benéfica retroagirá em benefício do réu, de acordo com o princípio da retroatividade benéfica penal. II Em relação ao tempo do crime, o direito penal brasileiro adota a teoria da atividade. III Em relação ao lugar do crime, o direito penal brasileiro adota a teoria do resultado. IV A lei penal mais benéfica aplica-se ao crime continuado ou ao crime permanente, ainda que ocorra superveniência de lei penal mais gravosa ao longo da atividade delitiva. Estão certos apenas os itens",
+      "fonte": "Cebraspe — CGE-CE — Auditor de Controle Interno, Área de Correição, 2019, questão 82",
+      "gabarito": 0,
+      "id": "q2-penal-06",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "A lei posterior que deixa de considerar crime determinado fato mantém a execução e os efeitos penais da sentença condenatória.",
+        "A lei posterior que, de qualquer modo, favorecer o agente aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.",
+        "A lei excepcional ou temporária deixa de se aplicar ao fato praticado durante sua vigência tão logo cessem as circunstâncias que a determinaram.",
+        "Considera-se praticado o crime no momento do resultado, ainda que a ação tenha ocorrido sob lei anterior mais benéfica.",
+        "A lei penal mais gravosa retroage para alcançar crime permanente já cessado antes de sua vigência."
+      ],
+      "assunto": "Aplicação da lei penal",
+      "comentario": "A alternativa correta reproduz o art. 2º, parágrafo único, do CP. A abolitio criminis cessa execução e efeitos penais (art. 2º, caput), a lei excepcional ou temporária é ultrativa (art. 3º) e o tempo do crime é o da ação ou omissão (art. 4º).",
+      "dificuldade": "facil",
+      "disciplina": "direito-penal",
+      "enunciado": "Sobre a aplicação da lei penal no tempo, assinale a alternativa correta.",
+      "fonte": "Questão inédita — estilo FCC",
+      "gabarito": 1,
+      "id": "q2-penal-07",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Lei penal no espaço",
+      "comentario": "É o art. 7º, I, b, combinado com o § 1º, do CP: nos casos do inciso I não se exigem as condições do § 2º, e a punição pela lei brasileira independe de absolvição ou condenação no estrangeiro.",
+      "dificuldade": "media",
+      "disciplina": "direito-penal",
+      "enunciado": "Julgue o item a seguir, acerca da lei penal no espaço. Fica sujeito à lei brasileira, embora cometido no estrangeiro, o crime contra o patrimônio ou a fé pública da União, hipótese de extraterritorialidade incondicionada, em que o agente é punido segundo a lei brasileira ainda que tenha sido absolvido ou condenado no estrangeiro.",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "gabarito": 0,
+      "id": "q2-penal-08",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "A embriaguez voluntária de João poderá ser considerada excludente de culpabilidade caso ele comprove que estava em estado de plena incapacidade nos momentos das ameaças.",
+        "A conduta de João configura crime continuado, porque ele praticou dois crimes de ameaça, com idêntica motivação e propósito, em condições semelhantes de tempo, lugar e modo de agir.",
+        "João não poderá ser submetido à prisão preventiva, dado que a pena máxima para o crime de ameaça é de seis meses de detenção.",
+        "A ameaça é um crime formal, que não exige resultado naturalístico, por isso é incabível indenização a título de danos morais a Maria.",
+        "Por ser a ameaça um crime de menor potencial ofensivo, João, se condenado, poderá ser beneficiado com a substituição da pena de detenção por pena restritiva de direitos."
+      ],
+      "assunto": "Concurso de crimes",
+      "comentario": "Dois crimes da mesma espécie (ameaça, art. 147 do CP), em condições semelhantes de tempo, lugar e maneira de execução, configuram crime continuado (art. 71 do CP). A embriaguez voluntária não exclui a imputabilidade (art. 28, II, do CP).",
+      "dificuldade": "media",
+      "disciplina": "direito-penal",
+      "enunciado": "João e Maria foram casados por cinco anos e, após o divórcio, continuaram a residir no mesmo lote, porém em casas diferentes. Certo dia, João, depois de ingerir bebidas alcoólicas, abordou Maria em um ponto de ônibus e, movido por ciúmes, iniciou uma discussão e a ameaçou de morte. Maria, ao retornar para casa à noite depois do trabalho, encontrou o ex-marido ainda embriagado; ele novamente a ameaçou de morte, acusando-a de traição. Ela foi à delegacia e registrou boletim de ocorrência acerca do acontecido, o que ensejou início de procedimento criminal contra João. Com referência a essa situação hipotética, assinale a opção correta à luz da jurisprudência dos tribunais superiores.",
+      "fonte": "Cebraspe — TJ-CE — Juiz Substituto, 2018, questão 32",
+      "gabarito": 1,
+      "id": "q2-penal-09",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Aplica-se somente a pena do crime mais grave, aumentada de um sexto até a metade, por se tratar de concurso formal próprio.",
+        "Aplica-se a pena de um só dos crimes, aumentada de um sexto a dois terços, por se tratar de crime continuado.",
+        "As penas aplicam-se cumulativamente, por se tratar de concurso formal impróprio.",
+        "Aplica-se somente a pena do crime menos grave, em razão do princípio da consunção.",
+        "As penas de multa, havendo, são aplicadas de forma única, pelo critério da exasperação."
+      ],
+      "assunto": "Concurso de crimes",
+      "comentario": "É o concurso formal impróprio do art. 70, segunda parte, do CP: ação única, crimes dolosos e desígnios autônomos impõem cumulação das penas. As multas, no concurso de crimes, são distintas e integrais (art. 72 do CP).",
+      "dificuldade": "media",
+      "disciplina": "direito-penal",
+      "enunciado": "Agente, mediante uma só ação, pratica dois crimes dolosos contra vítimas diferentes, com desígnios autônomos em relação a cada um deles. Nesse caso, quanto à aplicação da pena, assinale a afirmativa correta.",
+      "fonte": "Questão inédita — estilo FGV",
+      "gabarito": 2,
+      "id": "q2-penal-10",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Cabe à autoridade policial que tomar conhecimento da ocorrência lavrar o termo circunstanciado e encaminhá-lo imediatamente ao juizado, com o autor do fato e a vítima, providenciando-se as requisições dos exames periciais necessários.",
+        "Cabe à autoridade policial que tomar conhecimento da ocorrência requerer a prisão preventiva ao parquet, com o autor do fato e a vítima, providenciando-se as requisições dos exames periciais necessários.",
+        "Cabe ao Ministério Público, ao tomar conhecimento da ocorrência, lavrar o termo circunstanciado e encaminhá-lo imediatamente à autoridade policial, com o autor do fato e a vítima, para que sejam por esta providenciadas as requisições dos exames periciais necessários.",
+        "Ao autor de crime inafiançável que, após a lavratura do termo circunstanciado, for imediatamente encaminhado ao juizado ou assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante.",
+        "Na audiência preliminar, presente o representante do Ministério Público, o autor do fato e a vítima e, se possível, o responsável civil, acompanhados por seus advogados, o juiz esclarecerá sobre a possibilidade da composição dos danos e da aceitação da proposta de aplicação imediata de pena em regime semiaberto."
+      ],
+      "assunto": "TCO",
+      "comentario": "É a literalidade do art. 69 da Lei n.º 9.099/1995: a autoridade policial lavra o TCO e o encaminha de imediato ao juizado, com autor e vítima, requisitando os exames periciais necessários.",
+      "dificuldade": "facil",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "No que diz respeito ao termo circunstanciado de ocorrência assinale a opção correta, com base na Lei n.º 9.099/1995.",
+      "fonte": "Cebraspe — PC-PE — Delegado de Polícia, 2023, questão 42",
+      "gabarito": 0,
+      "id": "q2-proc-01",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "refere-se a instrumento legal limitado a constatar a ocorrência de crimes de menor potencial ofensivo e constitui atividade investigativa.",
+        "constitui instrumento cuja lavratura é função privativa da polícia judiciária.",
+        "deve ser lavrado em caso de crime que envolva violência doméstica ou familiar contra a mulher com pena máxima inferior a dois anos.",
+        "deve ser lavrado em caso de crime de lesão corporal culposa cometido na direção de veículo automotor em que o agente estava sob a influência de álcool.",
+        "pode ser lavrado pela Polícia Militar e pelo Corpo de Bombeiros Militar se houver norma estadual prevendo tal possibilidade."
+      ],
+      "assunto": "TCO",
+      "comentario": "O art. 69 da Lei n.º 9.099/1995 não reserva o TCO à polícia judiciária; o STF admite sua lavratura pela PM e pelo Corpo de Bombeiros Militar quando houver norma estadual, por se tratar de mero registro da ocorrência, sem atividade investigativa.",
+      "dificuldade": "media",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "Considerando a doutrina e o entendimento do STF, o termo circunstanciado de ocorrência",
+      "fonte": "Cebraspe — PC-RO — Delegado de Polícia, 2022, questão 42",
+      "gabarito": 4,
+      "id": "q2-proc-02",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "A autoridade policial que preside o inquérito policial para apurar crime de ação penal pública pode, fundamentadamente, decidir sobre a conveniência e(ou) oportunidade de diligências requisitadas pelo Ministério Público.",
+        "O inquérito policial, consoante o princípio da oficialidade, poderá ser instaurado apenas de ofício pela autoridade policial ou mediante requisição do Ministério Público.",
+        "Com base em denúncia anônima de fato criminoso, a autoridade policial pode, independentemente de apuração prévia, instaurar inquérito policial com fundamento exclusivo naquela informação anônima.",
+        "Não se permite ao indiciado qualquer tipo de intervenção probatória durante o inquérito policial.",
+        "O investigado deve ter acesso a todos os elementos já documentados nos autos do inquérito policial, ressalvadas as diligências em andamento cuja eficácia dependa do sigilo."
+      ],
+      "assunto": "Inquérito policial",
+      "comentario": "A Súmula Vinculante 14 do STF garante ao defensor acesso amplo aos elementos já documentados no inquérito; o sigilo do art. 20 do CPP alcança apenas as diligências em andamento cuja eficácia dele dependa.",
+      "dificuldade": "media",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "Assinale a opção correta, acerca de inquérito policial.",
+      "fonte": "Cebraspe — PC-RJ — Delegado de Polícia Civil de 3ª Classe, 2021, questão 31",
+      "gabarito": 4,
+      "id": "q2-proc-03",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Inquérito policial",
+      "comentario": "Errado. O art. 17 do CPP veda expressamente à autoridade policial mandar arquivar autos de inquérito; o arquivamento é promovido pelo Ministério Público, na forma do art. 28 do CPP.",
+      "dificuldade": "facil",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "Julgue o item a seguir. Concluídas as investigações sem elementos suficientes de autoria, a autoridade policial poderá mandar arquivar os autos do inquérito policial, comunicando o fato ao Ministério Público.",
+      "fonte": "Questão inédita — estilo FCC",
+      "gabarito": 1,
+      "id": "q2-proc-04",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens I e III estão certos.",
+        "Apenas os itens II e IV estão certos.",
+        "Apenas os itens III e IV estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "assunto": "Jurisdição e competência",
+      "comentario": "O item I decorre do art. 109, IV, da CF/88 (crime contra agente federal no exercício da função, julgado pelo júri federal por ser doloso contra a vida) e o III, da Súmula 209 do STJ (verba federal já incorporada ao patrimônio municipal atrai a justiça estadual). O CPP não cria foro por prerrogativa de função e há também a justiça eleitoral, o que invalida II e IV.",
+      "dificuldade": "dificil",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "No que se refere a jurisdição e competência no âmbito do direito processual penal, julgue os itens a seguir.\nI Compete ao tribunal do júri da justiça federal o julgamento de crime de homicídio doloso de agente público federal cometido com a intenção de obstar ou dificultar o exercício de suas atribuições.\nII A competência especial por prerrogativa de função somente pode ser fixada pela Constituição Federal de 1988, pelas constituições estaduais e pelo CPP.\nIII Compete à justiça comum estadual processar e julgar criminalmente prefeito que praticar o crime de desvio de verba federal transferida e incorporada ao patrimônio do município.\nIV A competência criminal é exercida exclusivamente pela justiça comum estadual, pela justiça federal e pela justiça militar.\nAssinale a opção correta.",
+      "fonte": "Cebraspe — PCCE — Delegado de Polícia Civil do Ceará, 2025, questão 40",
+      "gabarito": 1,
+      "id": "q2-proc-05",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "da agência bancária em que o autor recebeu os valores transferidos.",
+        "do domicílio da vítima.",
+        "do domicílio do réu, por ser a regra geral de competência territorial.",
+        "da prevenção, por ser incerto o lugar da consumação do delito.",
+        "em que foi aberta a conta bancária utilizada pelo autor para receber os valores."
+      ],
+      "assunto": "Jurisdição e competência",
+      "comentario": "Nos estelionatos praticados mediante depósito, transferência de valores ou pagamento por cheque, o art. 70, § 4º, do CPP fixa a competência pelo local do domicílio da vítima; havendo pluralidade de vítimas, firma-se pela prevenção.",
+      "dificuldade": "media",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "Nessa situação, a competência para processar e julgar o crime de estelionato será definida pelo local",
+      "fonte": "Questão inédita — estilo FGV",
+      "gabarito": 1,
+      "id": "q2-proc-06",
+      "origem": "inedita",
+      "texto_apoio": "Morador de Goiânia/GO foi vítima de estelionato praticado mediante transferência de valores de sua conta bancária, após ser induzido em erro por ligação telefônica originada de outro estado, onde o autor mantinha a conta de destino.",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "o corréu, desde que não tenha confessado a prática do delito.",
+        "o ofendido ou seu representante legal e, na falta destes, o cônjuge, o ascendente, o descendente ou o irmão do ofendido.",
+        "a testemunha ocular do fato, ainda que não seja vítima da infração penal.",
+        "o delegado de polícia que presidiu o inquérito policial, em razão do conhecimento dos fatos investigados.",
+        "o perito oficial que elaborou o laudo pericial juntado aos autos."
+      ],
+      "assunto": "Sujeitos processuais",
+      "comentario": "O art. 268 do CPP admite como assistente do Ministério Público o ofendido ou seu representante legal e, na falta, o cônjuge, ascendente, descendente ou irmão; o art. 270 do CPP veda expressamente a intervenção do corréu como assistente.",
+      "dificuldade": "facil",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "Nos termos do Código de Processo Penal, poderá intervir no processo, como assistente do Ministério Público na ação penal pública,",
+      "fonte": "Questão inédita — estilo Vunesp",
+      "gabarito": 1,
+      "id": "q2-proc-07",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Sujeitos processuais",
+      "comentario": "Certo. É a regra literal do art. 261 do CPP, expressão da ampla defesa (art. 5º, LV, da CF/88): se o acusado não constituir defensor, o juiz nomeará defensor dativo.",
+      "dificuldade": "facil",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "Julgue o item a seguir, acerca dos sujeitos processuais. Nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor.",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "gabarito": 0,
+      "id": "q2-proc-08",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "no caso de lesão corporal dolosa leve ou culposa, a ação penal será pública e condicionada à representação.",
+        "no caso de lesão corporal dolosa leve ou culposa, a ação penal será privada.",
+        "apenas no caso de lesão corporal culposa, a ação penal será pública e condicionada à representação.",
+        "no caso de lesão corporal dolosa leve, grave, gravíssima ou culposa, a ação penal será pública e condicionada à representação.",
+        "no caso de lesão corporal dolosa leve, a ação penal será pública e incondicionada."
+      ],
+      "assunto": "Ação penal",
+      "comentario": "O art. 88 da Lei n.º 9.099/1995 condiciona à representação do ofendido a ação penal relativa aos crimes de lesões corporais leves e lesões culposas, mantida sua natureza pública.",
+      "dificuldade": "facil",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "A Lei n° 9.099/95, relativa aos Juizados Especiais Cíveis e Criminais, prevê que,",
+      "fonte": "Vunesp — PC-BA — Investigador de Polícia Civil, 2018, questão 95",
+      "gabarito": 0,
+      "id": "q2-proc-09",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "O princípio do contraditório ou da bilateralidade da audiência possui respaldo constitucional, bem como impõe que às partes deve ser conferida a possibilidade de influir no convencimento do magistrado, oportunizando-se a participação e manifestação sobre os atos que constituem a evolução processual.",
+        "O princípio da presunção de inocência, também chamado de princípio do estado de inocência visa primordialmente à tutela da liberdade pessoal, preconizando que “ninguém será considerado culpado até o trânsito em julgado da sentença penal condenatória”.",
+        "O princípio da imparcialidade do juiz traduz o dever estatal de atribuir transparência aos atos que praticar, bem como fornecer todas as informações que lhe forem requeridas. Tal princípio reforça as garantias da independência e responsabilidade do magistrado.",
+        "O princípio do duplo grau de jurisdição se concretiza mediante a interposição de recursos, decorre da necessidade de possibilitar a determinados Órgãos do Poder Judiciário a revisão de decisões proferidas por juízes ou tribunais sujeitos à sua jurisdição.",
+        "O princípio da busca da verdade também é conhecido como princípio da livre investigação da prova no interior do pedido e princípio da imparcialidade do juiz na direção e apreciação da prova, bem como princípio da investigação, princípio inquisitivo ou princípio da investigação judicial da prova."
+      ],
+      "assunto": "Princípios do processo penal",
+      "comentario": "Transparência dos atos estatais é conteúdo do princípio da publicidade (arts. 5º, LX, e 93, IX, da CF/88), não da imparcialidade, que exige juiz equidistante das partes, garantida pelos impedimentos e suspeições dos arts. 252 a 254 do CPP.",
+      "dificuldade": "media",
+      "disciplina": "direito-processual-penal",
+      "enunciado": "No que diz respeito aos princípios que regem o processo penal, assinale a alternativa incorreta.",
+      "fonte": "IBFC — PM-RN — Aluno Oficial PM, 2022, questão 51",
+      "gabarito": 2,
+      "id": "q2-proc-10",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "ECA",
+      "comentario": "Certo. É o que dispõe o art. 172 do ECA (Lei n.º 8.069/1990); havendo repartição policial especializada no atendimento do adolescente, a ele deverá ser feito o encaminhamento, na forma do art. 172, parágrafo único.",
+      "dificuldade": "facil",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Julgue o item a seguir, com base no Estatuto da Criança e do Adolescente. O adolescente apreendido em flagrante de ato infracional será, desde logo, encaminhado à autoridade policial competente.",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "gabarito": 0,
+      "id": "q2-leg-01",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "A internação terá prazo determinado fixado na sentença, não podendo exceder a um ano.",
+        "Em nenhuma hipótese o período máximo de internação excederá a três anos.",
+        "A liberação do adolescente internado será compulsória aos dezoito anos de idade.",
+        "A manutenção da internação deverá ser reavaliada, no máximo, a cada dois anos.",
+        "Atingido o limite máximo de internação, o adolescente será necessariamente colocado em liberdade, vedada a sua transferência para o regime de semiliberdade ou de liberdade assistida."
+      ],
+      "assunto": "ECA",
+      "comentario": "O art. 121, § 3º, do ECA limita a internação a três anos; ela não comporta prazo determinado (§ 2º), é reavaliada no máximo a cada seis meses e a liberação compulsória ocorre aos vinte e um anos (§ 5º), podendo haver semiliberdade ou liberdade assistida ao fim do prazo máximo (§ 4º).",
+      "dificuldade": "media",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Acerca da medida socioeducativa de internação prevista no Estatuto da Criança e do Adolescente, assinale a alternativa correta.",
+      "fonte": "Questão inédita — estilo AOCP",
+      "gabarito": 1,
+      "id": "q2-leg-02",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "I e II, apenas.",
+        "III, apenas.",
+        "I, II e III.",
+        "II, apenas.",
+        "I e III, apenas."
+      ],
+      "assunto": "Estatuto da Pessoa Idosa",
+      "comentario": "Só a II está correta (art. 25, § 1º, da Lei n.º 10.741/2003). O desconto de 50% vem acompanhado de acesso preferencial (art. 23) e, no desempate em concurso, prefere-se o candidato de idade mais elevada (art. 27, parágrafo único).",
+      "dificuldade": "media",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Considere as seguintes afirmações em relação ao Estatuto do Idoso:\nI. A participação dos idosos em atividades culturais e de lazer será proporcionada mediante descontos de, pelo menos, 50% nos ingressos para eventos artísticos, culturais, esportivos e de lazer, sem acesso preferencial aos respectivos locais.\nII. As instituições de educação superior ofertarão às pessoas idosas, na perspectiva da educação ao longo da vida, cursos e programas de extensão, presenciais ou a distância, constituídos por atividades formais e não formais.\nIII. Para desempate em concurso público, o primeiro critério será o de idade, dando-se preferência ao de idade menos elevada.\nEstá correto o que se afirma em",
+      "fonte": "FCC — TRT6 — Técnico Judiciário, Área Administrativa, Especialidade Segurança, 2018, questão 68",
+      "gabarito": 3,
+      "id": "q2-leg-03",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Estatuto da Pessoa Idosa",
+      "comentario": "Errado. O art. 3º, § 2º, da Lei n.º 10.741/2003 assegura a prioridade especial aos maiores de oitenta anos de idade, e não de setenta e cinco.",
+      "dificuldade": "facil",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Julgue o item a seguir, com base no Estatuto da Pessoa Idosa. Entre as pessoas idosas, é assegurada prioridade especial aos maiores de setenta e cinco anos de idade, atendendo-se suas necessidades preferencialmente em relação às demais pessoas idosas.",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "gabarito": 1,
+      "id": "q2-leg-04",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "Aos maiores de dezoito anos de idade que residam em áreas rurais e que comprovem depender do uso de arma de fogo para prover sua subsistência alimentar e familiar será concedido porte de arma de fogo pelo Exército, na categoria caçador para subsistência.",
+        "Aos integrantes das guardas municipais dos municípios com mais de 40.000 e menos de 400.000 habitantes, quando em serviço, é autorizado o porte de arma.",
+        "Possuem porte de arma os integrantes das carreiras de Auditoria da Receita Federal do Brasil e de Auditoria-Fiscal do Trabalho, cargos de auditor-fiscal e analista tributário.",
+        "O caçador para subsistência que der outro uso à sua arma de fogo, independentemente de outras tipificações penais, não responderá por porte ilegal ou por disparo de arma de fogo de uso permitido.",
+        "Os agentes operacionais da Agência Brasileira de Inteligência e os agentes do Departamento de Segurança do Gabinete de Segurança Institucional da Presidência da República possuem porte de arma de fogo somente quando em serviço."
+      ],
+      "assunto": "Estatuto do Desarmamento",
+      "comentario": "O porte de arma é, em regra, proibido (art. 6º, caput, da Lei n.º 10.826/2003), mas o próprio art. 6º excepciona, entre outros, os integrantes das carreiras de Auditoria da Receita Federal do Brasil e de Auditoria-Fiscal do Trabalho, nos cargos de auditor-fiscal e analista tributário.",
+      "dificuldade": "media",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Assinale a opção correta com base no que dispõe a Lei n.º 10.826/2003 (Estatuto do Desarmamento).",
+      "fonte": "Cebraspe — PM-PA — Soldado, 2023, questão 50",
+      "gabarito": 2,
+      "id": "q2-leg-05",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "No caso de crime de associação para o tráfico de drogas, a ação controlada pode ser deferida pela autoridade judiciária sem a oitiva do Ministério Público.",
+        "A Lei de Drogas e a lei que trata de crime organizado (Lei n.º 12.850/2013) preveem os mesmos requisitos para a ação controlada.",
+        "A não atuação policial em relação aos portadores de drogas não possui amparo legal em nenhuma hipótese, além de constituir crime de prevaricação.",
+        "A ação controlada nos crimes previstos na Lei de Drogas independe de autorização judicial.",
+        "A ação controlada no crime de tráfico de drogas, atendidos os demais requisitos legais, é admitida em qualquer fase da persecução penal."
+      ],
+      "assunto": "Lei de Drogas",
+      "comentario": "O art. 53, II, da Lei n.º 11.343/2006 permite, em qualquer fase da persecução penal e mediante autorização judicial, ouvido o Ministério Público, retardar a intervenção policial sobre portadores e vendedores de drogas para identificar maior número de integrantes do tráfico — é a ação controlada.",
+      "dificuldade": "media",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Considerando a situação hipotética apresentada, assinale a opção correta.",
+      "fonte": "Cebraspe — PM-RO — Oficial Combatente da Polícia Militar do Estado de Rondônia, 2022, questão 41",
+      "gabarito": 4,
+      "id": "q2-leg-06",
+      "origem": "prova",
+      "texto_apoio": "Túlio, agente de polícia civil, recebeu ordem para investigar a venda de entorpecentes em um shopping center. O delegado responsável orientou Túlio no sentido de não agir, num primeiro momento, em relação aos portadores e vendedores de drogas, com o objetivo de identificar e responsabilizar um maior número de integrantes de operações de tráfico e de distribuição.",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Verificada a existência de risco atual ou iminente ou à integridade física e psicológica da mulher em situação de violência doméstica e familiar, a autoridade policial, quando o município não for sede de comarca, poderá aplicar, provisoriamente, até deliberação judicial, a medida protetiva de urgência consistente em encaminhamento da ofendida e seus dependentes a programa oficial ou comunitário de proteção ou de atendimento.",
+        "Resta configurada a violência doméstica e familiar contra a mulher em qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, desde que haja ou tenha havido coabitação.",
+        "Uma das formas de violência doméstica e familiar contra a mulher é a violência psicológica, entendida como qualquer conduta que configure calúnia, difamação ou injúria.",
+        "O delegado de polícia, nos termos da Lei Maria da Penha, assegurará à mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica, acesso prioritário à remoção quando servidora pública, integrante da administração direta ou indireta.",
+        "Nas causas decorrentes da prática de violência doméstica e familiar contra a mulher, a ofendida tem a opção de propor ação de divórcio ou de dissolução de união estável em juizado de violência doméstica e familiar contra a mulher."
+      ],
+      "assunto": "Lei Maria da Penha",
+      "comentario": "O art. 14, parágrafo único, da Lei n.º 11.340/2006 faculta à ofendida propor a ação de divórcio ou de dissolução de união estável no juizado de violência doméstica e familiar contra a mulher, que acumula competência cível e criminal.",
+      "dificuldade": "media",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Há quase duas décadas, vigora no Brasil a Lei n.º 11.340/2006, denominada Lei Maria da Penha. Com relação a este diploma legal, assinale a opção correta.",
+      "fonte": "Cebraspe — PC-PE — Delegado de Polícia, 2023, questão 62",
+      "gabarito": 4,
+      "id": "q2-leg-07",
+      "origem": "prova",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "Certo",
+        "Errado"
+      ],
+      "assunto": "Interceptação telefônica",
+      "comentario": "Certo. É uma das vedações do art. 2º, III, da Lei n.º 9.296/1996, ao lado da ausência de indícios razoáveis de autoria ou participação e da possibilidade de a prova ser feita por outros meios disponíveis (art. 2º, I e II).",
+      "dificuldade": "media",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Julgue o item a seguir, acerca da interceptação de comunicações telefônicas. Não será admitida a interceptação quando o fato investigado constituir infração penal punida, no máximo, com pena de detenção.",
+      "fonte": "Questão inédita — estilo Cebraspe",
+      "gabarito": 0,
+      "id": "q2-leg-08",
+      "origem": "inedita",
+      "tipo": "certo_errado"
+    },
+    {
+      "alternativas": [
+        "O tráfico de drogas em sua forma privilegiada é equiparado a crime hediondo para todos os fins legais.",
+        "Os crimes hediondos e os a eles equiparados são insuscetíveis de anistia, graça e indulto, bem como de fiança.",
+        "O rol de crimes hediondos previsto em lei é meramente exemplificativo, podendo o juiz reconhecer a hediondez de outros delitos igualmente graves.",
+        "É vedada, em qualquer hipótese, a progressão de regime aos condenados por crime hediondo ou equiparado.",
+        "A tentativa de crime hediondo não recebe o tratamento da Lei n.º 8.072/1990, que só se aplica aos delitos consumados."
+      ],
+      "assunto": "Crimes hediondos",
+      "comentario": "O art. 2º, I e II, da Lei n.º 8.072/1990 declara os crimes hediondos e equiparados insuscetíveis de anistia, graça, indulto e fiança, em sintonia com o art. 5º, XLIII, da CF/88; o rol do art. 1º é taxativo e alcança também as formas tentadas.",
+      "dificuldade": "media",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Acerca dos crimes hediondos e dos a eles equiparados, assinale a alternativa correta.",
+      "fonte": "Questão inédita — estilo FCC",
+      "gabarito": 1,
+      "id": "q2-leg-09",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    },
+    {
+      "alternativas": [
+        "três ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a quatro anos.",
+        "quatro ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a quatro anos, ou que sejam de caráter transnacional.",
+        "quatro ou mais pessoas, independentemente de estrutura ou divisão de tarefas, com objetivo de obter vantagem econômica mediante a prática de infrações penais cujas penas máximas sejam iguais ou superiores a quatro anos.",
+        "cinco ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, com objetivo de obter vantagem de qualquer natureza, mediante a prática de crimes hediondos ou equiparados.",
+        "quatro ou mais pessoas estruturalmente ordenada, com objetivo de obter vantagem de qualquer natureza, mediante a prática de infrações penais de qualquer natureza, ainda que punidas apenas com detenção."
+      ],
+      "assunto": "Organizações criminosas",
+      "comentario": "É a definição do art. 1º, § 1º, da Lei n.º 12.850/2013: quatro ou mais pessoas, estrutura ordenada com divisão de tarefas e objetivo de vantagem mediante infrações com pena máxima superior a quatro anos ou de caráter transnacional.",
+      "dificuldade": "media",
+      "disciplina": "legislacao-especial",
+      "enunciado": "Nos termos da Lei n.º 12.850/2013, considera-se organização criminosa a associação de",
+      "fonte": "Questão inédita — estilo Quadrix",
+      "gabarito": 1,
+      "id": "q2-leg-10",
+      "origem": "inedita",
+      "tipo": "multipla_escolha"
+    }
+  ]
+}
