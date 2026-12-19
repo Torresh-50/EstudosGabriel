@@ -75,3 +75,6 @@ th,td{text-align:left;padding:.5rem .4rem;border-bottom:1px solid var(--borda)}
 .timer-card{text-align:center}
 .timer-display{font-size:3.2rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1;margin:.4rem 0 .8rem}
 .timer-presets button{font-size:.92rem;padding:.5rem .4rem}
+
+.bloco.clicavel{cursor:pointer}
+.bloco.clicavel:hover{border-color:var(--primaria)}

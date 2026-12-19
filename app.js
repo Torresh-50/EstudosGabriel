@@ -81,7 +81,7 @@ let DADOS = null, QUESTOES = [], estado = carregarEstado();
 let sessao = null; // {lista:[questoes], idx, acertos, respondida:bool, modo:'normal'|'erros'}
 
 function estadoPadrao() {
-  return { versao: 1, aulas: {}, voltas: {}, checklist: {}, rodizioInicio: segundaDaSemana(new Date()),
+  return { versao: 1, aulas: {}, voltas: {}, checklist: {}, rodizioInicio: dataISO(new Date()),
            respostas: {}, erros: {}, tempos: {}, timer: null };
 }
 function carregarEstado() {
@@ -111,7 +111,8 @@ function fmtData(iso) { return parseISO(iso).toLocaleDateString("pt-BR"); }
 function semanaRodizio(hoje) {
   const ciclo = (DADOS.rodizio_legislacao_especial || []).length || 4;
   const inicio = parseISO(estado.rodizioInicio || segundaDaSemana(new Date()));
-  const semanas = Math.floor((parseISO(segundaDaSemana(hoje || new Date())) - inicio) / (7 * 864e5));
+  const ref = hoje ? parseISO(dataISO(hoje)) : parseISO(dataISO(new Date()));
+  const semanas = Math.floor((ref - inicio) / (7 * 864e5));
   return ((semanas % ciclo) + ciclo) % ciclo; // 0-based, funciona p/ datas passadas/futuras
 }
 function temaRodizio(hoje) {
@@ -298,14 +299,15 @@ function viewHoje() {
   html += cardTimer();
   html += `<div class="card"><strong>Rodízio de Legislação Especial — semana ${tema ? tema.semana : "?"}</strong><br>` +
     (tema ? esc(tema.temas.join(" + ")) : "") +
-    `<div class="linha" style="margin-top:.6rem"><label class="fixo" for="rodizio-inicio" style="margin:0">Ciclo começou em (segunda-feira):</label>` +
+    `<div class="linha" style="margin-top:.6rem"><label class="fixo" for="rodizio-inicio" style="margin:0">Ciclo começou em:</label>` +
     `<input type="date" id="rodizio-inicio" value="${esc(estado.rodizioInicio)}"></div>` +
-    `<p class="muted pequeno">Ajuste a data para o tema bater com a sua semana; o ciclo avança sozinho.</p></div>`;
+    `<p class="muted pequeno">Escolha o dia em que a semana 1 (Desarmamento) começou; o tema troca sozinho a cada 7 dias.</p></div>`;
   grade.forEach((item, i) => {
     const bloco = (DADOS.blocos || [])[i] || { id: "ABC"[i], minutos: 60 };
-    let extra = "";
+    let extra = "", cursoUrl = "";
     if (!item.startsWith("questoes:") && !ESPECIAIS[item]) {
       const prox = proximaAula(item);
+      if (prox) cursoUrl = prox.aula.curso_url;
       if (item === "legislacao-especial" && tema) extra += `<div>Tema da semana: <strong>${esc(tema.temas.join(" + "))}</strong></div>`;
       extra += prox
         ? `<div class="muted pequeno">Próxima aula: <a href="${esc(prox.aula.curso_url)}" target="_blank" rel="noopener">${esc(prox.aula.titulo)}</a> (${fmtMin(prox.aula.duracao_min)}) · ${esc(prox.mod.titulo)}</div>` +
@@ -319,7 +321,7 @@ function viewHoje() {
     } else if (item === "correcao-erros" || item === "revisao-semana") {
       extra = `<div><button type="button" data-ir-aba="erros">Abrir caderno de erros</button></div>`;
     }
-    html += `<div class="card bloco"><div class="letra" aria-hidden="true">${esc(bloco.id)}</div><div class="corpo">` +
+    html += `<div class="card bloco${cursoUrl ? " clicavel" : ""}"${cursoUrl ? ` data-curso="${esc(cursoUrl)}" title="Abrir na RB"` : ""}><div class="letra" aria-hidden="true">${esc(bloco.id)}</div><div class="corpo">` +
       `<h3>Bloco ${esc(bloco.id)} · ${fmtMin(bloco.minutos)} — ${esc(rotuloGrade(item))}</h3>${extra}` +
       `<label class="check"><input type="checkbox" data-check="${esc(bloco.id)}" ${check[bloco.id] ? "checked" : ""}> Feito</label>` +
       `</div></div>`;
@@ -331,12 +333,17 @@ function viewHoje() {
     `</div><p class="muted pequeno">Meta de ${fmtMin(DADOS.meta_minutos_dia || 150)}/dia — flexível, pode passar. Revisões em 1, 7 e 30 dias.</p>`;
   $("#view-hoje").innerHTML = html;
   $("#rodizio-inicio").addEventListener("change", e => {
-    if (e.target.value) { estado.rodizioInicio = segundaDaSemana(parseISO(e.target.value)); salvar(); renderTudo(); }
+    if (e.target.value) { estado.rodizioInicio = e.target.value; salvar(); renderTudo(); }
   });
   document.querySelectorAll("[data-check]").forEach(c => c.addEventListener("change", () => {
     estado.checklist[hojeISO] = estado.checklist[hojeISO] || {};
     estado.checklist[hojeISO][c.dataset.check] = c.checked; salvar();
   }));
+  document.querySelectorAll("[data-curso]").forEach(card =>
+    card.addEventListener("click", e => {
+      if (e.target.closest("a,button,input,label")) return;
+      window.open(card.dataset.curso, "_blank", "noopener");
+    }));
   ligarAtalhos($("#view-hoje"));
   ligarTimer();
 }
